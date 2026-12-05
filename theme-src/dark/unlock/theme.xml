@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HWTheme>
+    <item style="slide" />
+    <item package="com.huawei.ucdlockscreen" />
+    <item dynamicPath="lockscreen" />
+    <item minversion="2.0.24" />
+    <item title="EMUI 27 Liquid Glass Dark" />
+    <item title-cn="液态玻璃27" />
+    <item maxHeight="2340" />
+    <item baseVersion="6.0" />
+    <item asyncLoad="true" />
+    <item engineType="HWThemeEngine" />
+    <item supportChargingAnim="true" />
+</HWTheme>

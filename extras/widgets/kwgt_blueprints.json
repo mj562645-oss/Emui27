@@ -1,0 +1,138 @@
+{
+  "schema": "emui27-kwgt-blueprints-v1",
+  "targetDevice": "Huawei P30 (1080x2340, 4x6 or 5x6 home grid)",
+  "note": "Import the pre-rendered transparent glass PNG as an Image layer inside KWGT (Kustom Widget Maker) with zero live background blur loop for maximum battery life.",
+  "widgets": [
+    {
+      "id": "lg_clock_2x2",
+      "gridSize": "2x2",
+      "backgroundDark": "widget_clock_dark.png",
+      "backgroundLight": "widget_clock_light.png",
+      "layers": [
+        {
+          "type": "text",
+          "label": "Day",
+          "formula": "$df(EEEE)$",
+          "font": "Inter-SemiBold",
+          "size": 24,
+          "uppercase": true
+        },
+        {
+          "type": "text",
+          "label": "Time",
+          "formula": "$df(HH:mm)$",
+          "font": "Inter-Bold",
+          "size": 92,
+          "tabularNums": true
+        },
+        {
+          "type": "text",
+          "label": "Date",
+          "formula": "$df(MMM d, yyyy)$",
+          "font": "Inter-Medium",
+          "size": 22
+        }
+      ]
+    },
+    {
+      "id": "lg_weather_2x2",
+      "gridSize": "2x2",
+      "backgroundDark": "widget_weather_dark.png",
+      "backgroundLight": "widget_weather_light.png",
+      "layers": [
+        {
+          "type": "text",
+          "label": "City",
+          "formula": "$li(loc)$",
+          "font": "Inter-SemiBold",
+          "size": 22,
+          "uppercase": true
+        },
+        {
+          "type": "text",
+          "label": "Temp",
+          "formula": "$wi(temp)\u00b0$",
+          "font": "Inter-Light",
+          "size": 108
+        },
+        {
+          "type": "text",
+          "label": "Condition",
+          "formula": "$wi(cond)$",
+          "font": "Inter-SemiBold",
+          "size": 26
+        },
+        {
+          "type": "text",
+          "label": "HiLo",
+          "formula": "H:$wf(max,0)\u00b0$  L:$wf(min,0)\u00b0$",
+          "font": "Inter-Medium",
+          "size": 22
+        }
+      ]
+    },
+    {
+      "id": "lg_battery_2x2",
+      "gridSize": "2x2",
+      "backgroundDark": "widget_battery_dark.png",
+      "backgroundLight": "widget_battery_light.png",
+      "layers": [
+        {
+          "type": "progress_arc",
+          "formula": "$bi(level)$",
+          "min": 0,
+          "max": 100,
+          "colorDark": "#FF34D068",
+          "colorLight": "#FF24B453"
+        },
+        {
+          "type": "text",
+          "label": "Percent",
+          "formula": "$bi(level)%$",
+          "font": "Inter-Bold",
+          "size": 54
+        },
+        {
+          "type": "text",
+          "label": "Status",
+          "formula": "$if(bi(charging)=1, Charging, P30 OLED)$",
+          "font": "Inter-Medium",
+          "size": 22
+        }
+      ]
+    },
+    {
+      "id": "lg_music_4x2",
+      "gridSize": "4x2",
+      "backgroundDark": "widget_music_dark.png",
+      "backgroundLight": "widget_music_light.png",
+      "layers": [
+        {
+          "type": "bitmap",
+          "label": "AlbumArt",
+          "formula": "$mi(cover)$",
+          "cornerRadius": 36
+        },
+        {
+          "type": "text",
+          "label": "Title",
+          "formula": "$mi(title)$",
+          "font": "Inter-Bold",
+          "size": 34
+        },
+        {
+          "type": "text",
+          "label": "Artist",
+          "formula": "$mi(artist)$",
+          "font": "Inter-Regular",
+          "size": 24
+        },
+        {
+          "type": "progress_bar",
+          "formula": "$mi(percent)$",
+          "color": "#FFFF5E84"
+        }
+      ]
+    }
+  ]
+}

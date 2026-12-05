@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.android.contacts (dark) -->
+<resources>
+    <color name="hwfab_bg">#FF3B99FF</color>
+    <color name="hwfab_bg_pressed">#FF2580E8</color>
+    <color name="emui_fab_icon_start">#FFFFFFFF</color>
+    <color name="emui_fab_icon_end">#FFE6F2FF</color>
+    <color name="dialpad_digits_text_color">#FFF5F8FF</color>
+    <color name="dialpad_secondary_text_color">#B3C8D4E8</color>
+    <color name="dial_call_button_bg">#FF34D068</color>
+    <color name="contacts_list_bg">#FF05070B</color>
+    <color name="contacts_card_bg">#FF131926</color>
+    <color name="contacts_primary_text">#FFF5F8FF</color>
+    <color name="contacts_secondary_text">#B3C8D4E8</color>
+    <color name="emui_accent">#FF3B99FF</color>
+</resources>

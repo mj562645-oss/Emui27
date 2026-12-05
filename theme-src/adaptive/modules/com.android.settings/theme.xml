@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.android.settings (light) -->
+<resources>
+    <color name="settings_background">#FFF1F4F9</color>
+    <color name="settings_card_background">#FFFFFFFF</color>
+    <color name="settings_title_color">#FF0D1420</color>
+    <color name="settings_summary_color">#B32C394D</color>
+    <color name="emui_accent">#FF007AFF</color>
+</resources>

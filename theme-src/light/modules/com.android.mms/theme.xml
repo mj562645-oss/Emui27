@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.android.mms (light) -->
+<resources>
+    <color name="message_send_text_color">#FFFFFFFF</color>
+    <color name="message_receive_text_color">#FF0D1420</color>
+    <color name="message_list_bg_color">#FFF1F4F9</color>
+    <color name="message_item_subject_color">#B32C394D</color>
+    <color name="message_date_text_color">#7A526278</color>
+    <color name="message_composer_bg_color">#D9F9FBFF</color>
+    <color name="emui_accent">#FF007AFF</color>
+</resources>

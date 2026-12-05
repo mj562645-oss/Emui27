@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — framework-res (dark) -->
+<resources>
+    <color name="notification_primary_text_color_light">#FFF5F8FF</color>
+    <color name="notification_secondary_text_color_light">#B3C8D4E8</color>
+    <color name="notification_default_color">#FF3B99FF</color>
+    <color name="notification_material_background_color">#FF141B29</color>
+    <color name="GM2_grey_800">#FF111722</color>
+    <color name="background_material_dark">#FF05070B</color>
+    <color name="background_material_light">#FFF1F4F9</color>
+    <color name="accent_device_default_light">#FF007AFF</color>
+    <color name="accent_device_default_dark">#FF3B99FF</color>
+    <color name="primary_text_default_material_light">#FF0D1420</color>
+    <color name="primary_text_default_material_dark">#FFF5F8FF</color>
+</resources>

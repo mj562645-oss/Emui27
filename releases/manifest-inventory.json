@@ -1,0 +1,2891 @@
+{
+  "project": "EMUI OS 27 \u2014 Liquid Glass Edition",
+  "version": "12.0.0",
+  "targetDevice": "Huawei P30 (ELE-L29 / ELE-L09 / ELE-L04)",
+  "targetOS": "EMUI 12.0",
+  "generatedAt": "2026-12-04",
+  "packages": [
+    {
+      "file": "EMUI27_LiquidGlass_Dark.hwt",
+      "path": "releases/EMUI27_LiquidGlass_Dark.hwt",
+      "bytes": 11756544,
+      "sizeMB": 11.21,
+      "sha256": "7b6cd8332ae1011feaf729683ed14e58e29b3525c56114bfffe327c5533b42fa",
+      "nestedModules": [
+        "icons",
+        "com.android.calendar",
+        "com.android.contacts",
+        "com.android.deskclock",
+        "com.android.gallery3d",
+        "com.android.incallui",
+        "com.android.mediacenter",
+        "com.android.mms",
+        "com.android.phone",
+        "com.android.server.telecom",
+        "com.android.settings",
+        "com.android.systemui",
+        "com.huawei.android.launcher",
+        "com.huawei.calculator",
+        "com.huawei.hidisk",
+        "com.huawei.mediacontroller",
+        "com.huawei.phone.recorder",
+        "framework-res",
+        "framework-res-hwext"
+      ],
+      "rootEntries": 67,
+      "entries": [
+        {
+          "entry": "description.xml",
+          "type": "file",
+          "bytes": 686
+        },
+        {
+          "entry": "preview/cover.jpg",
+          "type": "file",
+          "bytes": 226984
+        },
+        {
+          "entry": "preview/icon_small.jpg",
+          "type": "file",
+          "bytes": 27563
+        },
+        {
+          "entry": "preview/icon_small_1.jpg",
+          "type": "file",
+          "bytes": 26306
+        },
+        {
+          "entry": "preview/preview_contacts_0.jpg",
+          "type": "file",
+          "bytes": 122476
+        },
+        {
+          "entry": "preview/preview_contacts_1.jpg",
+          "type": "file",
+          "bytes": 151353
+        },
+        {
+          "entry": "preview/preview_contacts_2.jpg",
+          "type": "file",
+          "bytes": 128757
+        },
+        {
+          "entry": "preview/preview_icons_0.jpg",
+          "type": "file",
+          "bytes": 245319
+        },
+        {
+          "entry": "preview/preview_systemui_0.jpg",
+          "type": "file",
+          "bytes": 198507
+        },
+        {
+          "entry": "preview/preview_unlock_0.jpg",
+          "type": "file",
+          "bytes": 249283
+        },
+        {
+          "entry": "preview/preview_unlock_1.jpg",
+          "type": "file",
+          "bytes": 159503
+        },
+        {
+          "entry": "preview/preview_widget_0.jpg",
+          "type": "file",
+          "bytes": 291533
+        },
+        {
+          "entry": "preview/preview_widget_1.jpg",
+          "type": "file",
+          "bytes": 277776
+        },
+        {
+          "entry": "unlock/theme.xml",
+          "type": "file",
+          "bytes": 463
+        },
+        {
+          "entry": "unlock/lockscreen/ambient_sheen.png",
+          "type": "file",
+          "bytes": 30715
+        },
+        {
+          "entry": "unlock/lockscreen/bg_lock.jpg",
+          "type": "file",
+          "bytes": 319681
+        },
+        {
+          "entry": "unlock/lockscreen/btn_camera.png",
+          "type": "file",
+          "bytes": 18870
+        },
+        {
+          "entry": "unlock/lockscreen/btn_camera_press.png",
+          "type": "file",
+          "bytes": 17094
+        },
+        {
+          "entry": "unlock/lockscreen/btn_flashlight_off.png",
+          "type": "file",
+          "bytes": 17554
+        },
+        {
+          "entry": "unlock/lockscreen/btn_flashlight_on.png",
+          "type": "file",
+          "bytes": 16143
+        },
+        {
+          "entry": "unlock/lockscreen/charge_glow.png",
+          "type": "file",
+          "bytes": 82280
+        },
+        {
+          "entry": "unlock/lockscreen/charge_pill_bg.png",
+          "type": "file",
+          "bytes": 5564
+        },
+        {
+          "entry": "unlock/lockscreen/charge_ring_normal.png",
+          "type": "file",
+          "bytes": 91768
+        },
+        {
+          "entry": "unlock/lockscreen/charge_ring_super.png",
+          "type": "file",
+          "bytes": 101984
+        },
+        {
+          "entry": "unlock/lockscreen/charge_scrim.png",
+          "type": "file",
+          "bytes": 79
+        },
+        {
+          "entry": "unlock/lockscreen/depth_fg.png",
+          "type": "file",
+          "bytes": 73407
+        },
+        {
+          "entry": "unlock/lockscreen/fp_halo_inner.png",
+          "type": "file",
+          "bytes": 16483
+        },
+        {
+          "entry": "unlock/lockscreen/fp_halo_outer.png",
+          "type": "file",
+          "bytes": 18566
+        },
+        {
+          "entry": "unlock/lockscreen/home_bar.png",
+          "type": "file",
+          "bytes": 476
+        },
+        {
+          "entry": "unlock/lockscreen/ic_lock.png",
+          "type": "file",
+          "bytes": 1313
+        },
+        {
+          "entry": "unlock/lockscreen/manifest.xml",
+          "type": "file",
+          "bytes": 10597
+        },
+        {
+          "entry": "unlock/lockscreen/screen_torch_overlay.png",
+          "type": "file",
+          "bytes": 87
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_0.png",
+          "type": "file",
+          "bytes": 31572
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_1.png",
+          "type": "file",
+          "bytes": 11927
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_2.png",
+          "type": "file",
+          "bytes": 26994
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_3.png",
+          "type": "file",
+          "bytes": 31457
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_4.png",
+          "type": "file",
+          "bytes": 25114
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_5.png",
+          "type": "file",
+          "bytes": 29574
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_6.png",
+          "type": "file",
+          "bytes": 34349
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_7.png",
+          "type": "file",
+          "bytes": 17172
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_8.png",
+          "type": "file",
+          "bytes": 35222
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_9.png",
+          "type": "file",
+          "bytes": 34986
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_dot.png",
+          "type": "file",
+          "bytes": 9888
+        },
+        {
+          "entry": "wallpaper/home_dark_wallpaper_0.jpg",
+          "type": "file",
+          "bytes": 521745
+        },
+        {
+          "entry": "wallpaper/home_wallpaper_0.jpg",
+          "type": "file",
+          "bytes": 521745
+        },
+        {
+          "entry": "wallpaper/home_wallpaper_1.jpg",
+          "type": "file",
+          "bytes": 614956
+        },
+        {
+          "entry": "wallpaper/unlock_wallpaper_0.jpg",
+          "type": "file",
+          "bytes": 280722
+        },
+        {
+          "entry": "wallpaper/unlock_wallpaper_1.jpg",
+          "type": "file",
+          "bytes": 316959
+        },
+        {
+          "entry": "icons",
+          "type": "nested_zip",
+          "bytes": 4244246,
+          "innerFiles": 135
+        },
+        {
+          "entry": "com.android.calendar",
+          "type": "nested_zip",
+          "bytes": 55223,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.contacts",
+          "type": "nested_zip",
+          "bytes": 557346,
+          "innerFiles": 42
+        },
+        {
+          "entry": "com.android.deskclock",
+          "type": "nested_zip",
+          "bytes": 55218,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.gallery3d",
+          "type": "nested_zip",
+          "bytes": 55236,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.incallui",
+          "type": "nested_zip",
+          "bytes": 55257,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.mediacenter",
+          "type": "nested_zip",
+          "bytes": 55228,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.mms",
+          "type": "nested_zip",
+          "bytes": 142642,
+          "innerFiles": 27
+        },
+        {
+          "entry": "com.android.phone",
+          "type": "nested_zip",
+          "bytes": 54932,
+          "innerFiles": 10
+        },
+        {
+          "entry": "com.android.server.telecom",
+          "type": "nested_zip",
+          "bytes": 54932,
+          "innerFiles": 10
+        },
+        {
+          "entry": "com.android.settings",
+          "type": "nested_zip",
+          "bytes": 55243,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.systemui",
+          "type": "nested_zip",
+          "bytes": 243827,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.huawei.android.launcher",
+          "type": "nested_zip",
+          "bytes": 191911,
+          "innerFiles": 22
+        },
+        {
+          "entry": "com.huawei.calculator",
+          "type": "nested_zip",
+          "bytes": 55243,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.huawei.hidisk",
+          "type": "nested_zip",
+          "bytes": 55217,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.huawei.mediacontroller",
+          "type": "nested_zip",
+          "bytes": 243827,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.huawei.phone.recorder",
+          "type": "nested_zip",
+          "bytes": 54932,
+          "innerFiles": 10
+        },
+        {
+          "entry": "framework-res",
+          "type": "nested_zip",
+          "bytes": 426,
+          "innerFiles": 1
+        },
+        {
+          "entry": "framework-res-hwext",
+          "type": "nested_zip",
+          "bytes": 54532,
+          "innerFiles": 10
+        }
+      ]
+    },
+    {
+      "file": "EMUI27_LiquidGlass_Light.hwt",
+      "path": "releases/EMUI27_LiquidGlass_Light.hwt",
+      "bytes": 9752454,
+      "sizeMB": 9.3,
+      "sha256": "12ffe06857ac0ff8ecd8390be2766f90307118afd63315c7a084788b5d93c936",
+      "nestedModules": [
+        "icons",
+        "com.android.calendar",
+        "com.android.contacts",
+        "com.android.deskclock",
+        "com.android.gallery3d",
+        "com.android.incallui",
+        "com.android.mediacenter",
+        "com.android.mms",
+        "com.android.phone",
+        "com.android.server.telecom",
+        "com.android.settings",
+        "com.android.systemui",
+        "com.huawei.android.launcher",
+        "com.huawei.calculator",
+        "com.huawei.hidisk",
+        "com.huawei.mediacontroller",
+        "com.huawei.phone.recorder",
+        "framework-res",
+        "framework-res-hwext"
+      ],
+      "rootEntries": 66,
+      "entries": [
+        {
+          "entry": "description.xml",
+          "type": "file",
+          "bytes": 654
+        },
+        {
+          "entry": "preview/cover.jpg",
+          "type": "file",
+          "bytes": 217285
+        },
+        {
+          "entry": "preview/icon_small.jpg",
+          "type": "file",
+          "bytes": 21382
+        },
+        {
+          "entry": "preview/icon_small_1.jpg",
+          "type": "file",
+          "bytes": 19178
+        },
+        {
+          "entry": "preview/preview_contacts_0.jpg",
+          "type": "file",
+          "bytes": 98620
+        },
+        {
+          "entry": "preview/preview_contacts_1.jpg",
+          "type": "file",
+          "bytes": 142749
+        },
+        {
+          "entry": "preview/preview_contacts_2.jpg",
+          "type": "file",
+          "bytes": 110546
+        },
+        {
+          "entry": "preview/preview_icons_0.jpg",
+          "type": "file",
+          "bytes": 203665
+        },
+        {
+          "entry": "preview/preview_systemui_0.jpg",
+          "type": "file",
+          "bytes": 182686
+        },
+        {
+          "entry": "preview/preview_unlock_0.jpg",
+          "type": "file",
+          "bytes": 242373
+        },
+        {
+          "entry": "preview/preview_unlock_1.jpg",
+          "type": "file",
+          "bytes": 139023
+        },
+        {
+          "entry": "preview/preview_widget_0.jpg",
+          "type": "file",
+          "bytes": 265664
+        },
+        {
+          "entry": "preview/preview_widget_1.jpg",
+          "type": "file",
+          "bytes": 249236
+        },
+        {
+          "entry": "unlock/theme.xml",
+          "type": "file",
+          "bytes": 464
+        },
+        {
+          "entry": "unlock/lockscreen/ambient_sheen.png",
+          "type": "file",
+          "bytes": 39119
+        },
+        {
+          "entry": "unlock/lockscreen/bg_lock.jpg",
+          "type": "file",
+          "bytes": 348185
+        },
+        {
+          "entry": "unlock/lockscreen/btn_camera.png",
+          "type": "file",
+          "bytes": 16766
+        },
+        {
+          "entry": "unlock/lockscreen/btn_camera_press.png",
+          "type": "file",
+          "bytes": 21518
+        },
+        {
+          "entry": "unlock/lockscreen/btn_flashlight_off.png",
+          "type": "file",
+          "bytes": 15346
+        },
+        {
+          "entry": "unlock/lockscreen/btn_flashlight_on.png",
+          "type": "file",
+          "bytes": 20579
+        },
+        {
+          "entry": "unlock/lockscreen/charge_glow.png",
+          "type": "file",
+          "bytes": 82280
+        },
+        {
+          "entry": "unlock/lockscreen/charge_pill_bg.png",
+          "type": "file",
+          "bytes": 3800
+        },
+        {
+          "entry": "unlock/lockscreen/charge_ring_normal.png",
+          "type": "file",
+          "bytes": 91768
+        },
+        {
+          "entry": "unlock/lockscreen/charge_ring_super.png",
+          "type": "file",
+          "bytes": 101984
+        },
+        {
+          "entry": "unlock/lockscreen/charge_scrim.png",
+          "type": "file",
+          "bytes": 79
+        },
+        {
+          "entry": "unlock/lockscreen/depth_fg.png",
+          "type": "file",
+          "bytes": 93234
+        },
+        {
+          "entry": "unlock/lockscreen/fp_halo_inner.png",
+          "type": "file",
+          "bytes": 18317
+        },
+        {
+          "entry": "unlock/lockscreen/fp_halo_outer.png",
+          "type": "file",
+          "bytes": 20094
+        },
+        {
+          "entry": "unlock/lockscreen/home_bar.png",
+          "type": "file",
+          "bytes": 713
+        },
+        {
+          "entry": "unlock/lockscreen/ic_lock.png",
+          "type": "file",
+          "bytes": 1444
+        },
+        {
+          "entry": "unlock/lockscreen/manifest.xml",
+          "type": "file",
+          "bytes": 10598
+        },
+        {
+          "entry": "unlock/lockscreen/screen_torch_overlay.png",
+          "type": "file",
+          "bytes": 87
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_0.png",
+          "type": "file",
+          "bytes": 33965
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_1.png",
+          "type": "file",
+          "bytes": 14368
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_2.png",
+          "type": "file",
+          "bytes": 29992
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_3.png",
+          "type": "file",
+          "bytes": 34128
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_4.png",
+          "type": "file",
+          "bytes": 26301
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_5.png",
+          "type": "file",
+          "bytes": 31409
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_6.png",
+          "type": "file",
+          "bytes": 37296
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_7.png",
+          "type": "file",
+          "bytes": 19052
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_8.png",
+          "type": "file",
+          "bytes": 37591
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_9.png",
+          "type": "file",
+          "bytes": 37037
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_dot.png",
+          "type": "file",
+          "bytes": 10280
+        },
+        {
+          "entry": "wallpaper/home_wallpaper_0.jpg",
+          "type": "file",
+          "bytes": 555301
+        },
+        {
+          "entry": "wallpaper/home_wallpaper_1.jpg",
+          "type": "file",
+          "bytes": 579340
+        },
+        {
+          "entry": "wallpaper/unlock_wallpaper_0.jpg",
+          "type": "file",
+          "bytes": 320630
+        },
+        {
+          "entry": "wallpaper/unlock_wallpaper_1.jpg",
+          "type": "file",
+          "bytes": 296939
+        },
+        {
+          "entry": "icons",
+          "type": "nested_zip",
+          "bytes": 3062918,
+          "innerFiles": 135
+        },
+        {
+          "entry": "com.android.calendar",
+          "type": "nested_zip",
+          "bytes": 51032,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.contacts",
+          "type": "nested_zip",
+          "bytes": 564438,
+          "innerFiles": 42
+        },
+        {
+          "entry": "com.android.deskclock",
+          "type": "nested_zip",
+          "bytes": 51029,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.gallery3d",
+          "type": "nested_zip",
+          "bytes": 51050,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.incallui",
+          "type": "nested_zip",
+          "bytes": 51074,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.mediacenter",
+          "type": "nested_zip",
+          "bytes": 51042,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.mms",
+          "type": "nested_zip",
+          "bytes": 113621,
+          "innerFiles": 27
+        },
+        {
+          "entry": "com.android.phone",
+          "type": "nested_zip",
+          "bytes": 50748,
+          "innerFiles": 10
+        },
+        {
+          "entry": "com.android.server.telecom",
+          "type": "nested_zip",
+          "bytes": 50748,
+          "innerFiles": 10
+        },
+        {
+          "entry": "com.android.settings",
+          "type": "nested_zip",
+          "bytes": 51056,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.android.systemui",
+          "type": "nested_zip",
+          "bytes": 200786,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.huawei.android.launcher",
+          "type": "nested_zip",
+          "bytes": 158113,
+          "innerFiles": 22
+        },
+        {
+          "entry": "com.huawei.calculator",
+          "type": "nested_zip",
+          "bytes": 51053,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.huawei.hidisk",
+          "type": "nested_zip",
+          "bytes": 51028,
+          "innerFiles": 11
+        },
+        {
+          "entry": "com.huawei.mediacontroller",
+          "type": "nested_zip",
+          "bytes": 200786,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.huawei.phone.recorder",
+          "type": "nested_zip",
+          "bytes": 50748,
+          "innerFiles": 10
+        },
+        {
+          "entry": "framework-res",
+          "type": "nested_zip",
+          "bytes": 425,
+          "innerFiles": 1
+        },
+        {
+          "entry": "framework-res-hwext",
+          "type": "nested_zip",
+          "bytes": 50348,
+          "innerFiles": 10
+        }
+      ]
+    },
+    {
+      "file": "EMUI27_LiquidGlass_Adaptive.hwt",
+      "path": "releases/EMUI27_LiquidGlass_Adaptive.hwt",
+      "bytes": 11860608,
+      "sizeMB": 11.31,
+      "sha256": "2840cf41932610f63dbd96e5232fe1db71566b7fcce4033f5c8b90c817b38126",
+      "nestedModules": [
+        "icons",
+        "com.android.calendar",
+        "com.android.contacts",
+        "com.android.deskclock",
+        "com.android.gallery3d",
+        "com.android.incallui",
+        "com.android.mediacenter",
+        "com.android.mms",
+        "com.android.phone",
+        "com.android.server.telecom",
+        "com.android.settings",
+        "com.android.systemui",
+        "com.huawei.android.launcher",
+        "com.huawei.calculator",
+        "com.huawei.hidisk",
+        "com.huawei.mediacontroller",
+        "com.huawei.phone.recorder",
+        "framework-res",
+        "framework-res-hwext"
+      ],
+      "rootEntries": 68,
+      "entries": [
+        {
+          "entry": "description.xml",
+          "type": "file",
+          "bytes": 680
+        },
+        {
+          "entry": "preview/cover.jpg",
+          "type": "file",
+          "bytes": 217285
+        },
+        {
+          "entry": "preview/icon_small.jpg",
+          "type": "file",
+          "bytes": 21382
+        },
+        {
+          "entry": "preview/icon_small_1.jpg",
+          "type": "file",
+          "bytes": 19178
+        },
+        {
+          "entry": "preview/preview_contacts_0.jpg",
+          "type": "file",
+          "bytes": 98620
+        },
+        {
+          "entry": "preview/preview_contacts_1.jpg",
+          "type": "file",
+          "bytes": 142749
+        },
+        {
+          "entry": "preview/preview_contacts_2.jpg",
+          "type": "file",
+          "bytes": 110546
+        },
+        {
+          "entry": "preview/preview_icons_0.jpg",
+          "type": "file",
+          "bytes": 203665
+        },
+        {
+          "entry": "preview/preview_systemui_0.jpg",
+          "type": "file",
+          "bytes": 182686
+        },
+        {
+          "entry": "preview/preview_unlock_0.jpg",
+          "type": "file",
+          "bytes": 242373
+        },
+        {
+          "entry": "preview/preview_unlock_1.jpg",
+          "type": "file",
+          "bytes": 139023
+        },
+        {
+          "entry": "preview/preview_widget_0.jpg",
+          "type": "file",
+          "bytes": 265664
+        },
+        {
+          "entry": "preview/preview_widget_1.jpg",
+          "type": "file",
+          "bytes": 249236
+        },
+        {
+          "entry": "unlock/theme.xml",
+          "type": "file",
+          "bytes": 464
+        },
+        {
+          "entry": "unlock/lockscreen/ambient_sheen.png",
+          "type": "file",
+          "bytes": 39119
+        },
+        {
+          "entry": "unlock/lockscreen/bg_lock.jpg",
+          "type": "file",
+          "bytes": 348185
+        },
+        {
+          "entry": "unlock/lockscreen/btn_camera.png",
+          "type": "file",
+          "bytes": 16766
+        },
+        {
+          "entry": "unlock/lockscreen/btn_camera_press.png",
+          "type": "file",
+          "bytes": 21518
+        },
+        {
+          "entry": "unlock/lockscreen/btn_flashlight_off.png",
+          "type": "file",
+          "bytes": 15346
+        },
+        {
+          "entry": "unlock/lockscreen/btn_flashlight_on.png",
+          "type": "file",
+          "bytes": 20579
+        },
+        {
+          "entry": "unlock/lockscreen/charge_glow.png",
+          "type": "file",
+          "bytes": 82280
+        },
+        {
+          "entry": "unlock/lockscreen/charge_pill_bg.png",
+          "type": "file",
+          "bytes": 3800
+        },
+        {
+          "entry": "unlock/lockscreen/charge_ring_normal.png",
+          "type": "file",
+          "bytes": 91768
+        },
+        {
+          "entry": "unlock/lockscreen/charge_ring_super.png",
+          "type": "file",
+          "bytes": 101984
+        },
+        {
+          "entry": "unlock/lockscreen/charge_scrim.png",
+          "type": "file",
+          "bytes": 79
+        },
+        {
+          "entry": "unlock/lockscreen/depth_fg.png",
+          "type": "file",
+          "bytes": 93234
+        },
+        {
+          "entry": "unlock/lockscreen/fp_halo_inner.png",
+          "type": "file",
+          "bytes": 18317
+        },
+        {
+          "entry": "unlock/lockscreen/fp_halo_outer.png",
+          "type": "file",
+          "bytes": 20094
+        },
+        {
+          "entry": "unlock/lockscreen/home_bar.png",
+          "type": "file",
+          "bytes": 713
+        },
+        {
+          "entry": "unlock/lockscreen/ic_lock.png",
+          "type": "file",
+          "bytes": 1444
+        },
+        {
+          "entry": "unlock/lockscreen/manifest.xml",
+          "type": "file",
+          "bytes": 10598
+        },
+        {
+          "entry": "unlock/lockscreen/screen_torch_overlay.png",
+          "type": "file",
+          "bytes": 87
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_0.png",
+          "type": "file",
+          "bytes": 33965
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_1.png",
+          "type": "file",
+          "bytes": 14368
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_2.png",
+          "type": "file",
+          "bytes": 29992
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_3.png",
+          "type": "file",
+          "bytes": 34128
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_4.png",
+          "type": "file",
+          "bytes": 26301
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_5.png",
+          "type": "file",
+          "bytes": 31409
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_6.png",
+          "type": "file",
+          "bytes": 37296
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_7.png",
+          "type": "file",
+          "bytes": 19052
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_8.png",
+          "type": "file",
+          "bytes": 37591
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_9.png",
+          "type": "file",
+          "bytes": 37037
+        },
+        {
+          "entry": "unlock/lockscreen/time/t_dot.png",
+          "type": "file",
+          "bytes": 10280
+        },
+        {
+          "entry": "wallpaper/home_dark_wallpaper_0.jpg",
+          "type": "file",
+          "bytes": 521745
+        },
+        {
+          "entry": "wallpaper/home_dark_wallpaper_1.jpg",
+          "type": "file",
+          "bytes": 614956
+        },
+        {
+          "entry": "wallpaper/home_wallpaper_0.jpg",
+          "type": "file",
+          "bytes": 555301
+        },
+        {
+          "entry": "wallpaper/home_wallpaper_1.jpg",
+          "type": "file",
+          "bytes": 579340
+        },
+        {
+          "entry": "wallpaper/unlock_wallpaper_0.jpg",
+          "type": "file",
+          "bytes": 320630
+        },
+        {
+          "entry": "wallpaper/unlock_wallpaper_1.jpg",
+          "type": "file",
+          "bytes": 280722
+        },
+        {
+          "entry": "icons",
+          "type": "nested_zip",
+          "bytes": 3062918,
+          "innerFiles": 135
+        },
+        {
+          "entry": "com.android.calendar",
+          "type": "nested_zip",
+          "bytes": 105764,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.android.contacts",
+          "type": "nested_zip",
+          "bytes": 619170,
+          "innerFiles": 52
+        },
+        {
+          "entry": "com.android.deskclock",
+          "type": "nested_zip",
+          "bytes": 105761,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.android.gallery3d",
+          "type": "nested_zip",
+          "bytes": 105782,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.android.incallui",
+          "type": "nested_zip",
+          "bytes": 105806,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.android.mediacenter",
+          "type": "nested_zip",
+          "bytes": 105774,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.android.mms",
+          "type": "nested_zip",
+          "bytes": 168353,
+          "innerFiles": 37
+        },
+        {
+          "entry": "com.android.phone",
+          "type": "nested_zip",
+          "bytes": 105480,
+          "innerFiles": 20
+        },
+        {
+          "entry": "com.android.server.telecom",
+          "type": "nested_zip",
+          "bytes": 105480,
+          "innerFiles": 20
+        },
+        {
+          "entry": "com.android.settings",
+          "type": "nested_zip",
+          "bytes": 105788,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.android.systemui",
+          "type": "nested_zip",
+          "bytes": 284192,
+          "innerFiles": 34
+        },
+        {
+          "entry": "com.huawei.android.launcher",
+          "type": "nested_zip",
+          "bytes": 212845,
+          "innerFiles": 32
+        },
+        {
+          "entry": "com.huawei.calculator",
+          "type": "nested_zip",
+          "bytes": 105785,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.huawei.hidisk",
+          "type": "nested_zip",
+          "bytes": 105760,
+          "innerFiles": 21
+        },
+        {
+          "entry": "com.huawei.mediacontroller",
+          "type": "nested_zip",
+          "bytes": 284192,
+          "innerFiles": 34
+        },
+        {
+          "entry": "com.huawei.phone.recorder",
+          "type": "nested_zip",
+          "bytes": 105480,
+          "innerFiles": 20
+        },
+        {
+          "entry": "framework-res",
+          "type": "nested_zip",
+          "bytes": 425,
+          "innerFiles": 1
+        },
+        {
+          "entry": "framework-res-hwext",
+          "type": "nested_zip",
+          "bytes": 104680,
+          "innerFiles": 20
+        }
+      ]
+    },
+    {
+      "file": "EMUI27_Inter_Font.hwt",
+      "path": "releases/EMUI27_Inter_Font.hwt",
+      "bytes": 2390656,
+      "sizeMB": 2.28,
+      "sha256": "1262a9dc698a620a284f3b48b2cfaa4d6eeb65a7837378e3fa017a3d7c933793",
+      "nestedModules": [],
+      "rootEntries": 16,
+      "entries": [
+        {
+          "entry": "description.xml",
+          "type": "file",
+          "bytes": 521
+        },
+        {
+          "entry": "preview/cover.jpg",
+          "type": "file",
+          "bytes": 202948
+        },
+        {
+          "entry": "preview/preview_fonts_0.jpg",
+          "type": "file",
+          "bytes": 202948
+        },
+        {
+          "entry": "fonts/DroidSans-Bold.ttf",
+          "type": "file",
+          "bytes": 330508
+        },
+        {
+          "entry": "fonts/DroidSans.ttf",
+          "type": "file",
+          "bytes": 325388
+        },
+        {
+          "entry": "fonts/LICENSE.txt",
+          "type": "file",
+          "bytes": 4366
+        },
+        {
+          "entry": "fonts/Roboto-Bold.ttf",
+          "type": "file",
+          "bytes": 330508
+        },
+        {
+          "entry": "fonts/Roboto-BoldItalic.ttf",
+          "type": "file",
+          "bytes": 334808
+        },
+        {
+          "entry": "fonts/Roboto-Italic.ttf",
+          "type": "file",
+          "bytes": 329108
+        },
+        {
+          "entry": "fonts/Roboto-Light.ttf",
+          "type": "file",
+          "bytes": 326224
+        },
+        {
+          "entry": "fonts/Roboto-LightItalic.ttf",
+          "type": "file",
+          "bytes": 330516
+        },
+        {
+          "entry": "fonts/Roboto-Medium.ttf",
+          "type": "file",
+          "bytes": 330452
+        },
+        {
+          "entry": "fonts/Roboto-MediumItalic.ttf",
+          "type": "file",
+          "bytes": 334408
+        },
+        {
+          "entry": "fonts/Roboto-Regular.ttf",
+          "type": "file",
+          "bytes": 325388
+        },
+        {
+          "entry": "fonts/Roboto-Thin.ttf",
+          "type": "file",
+          "bytes": 324300
+        },
+        {
+          "entry": "fonts/Roboto-ThinItalic.ttf",
+          "type": "file",
+          "bytes": 329192
+        }
+      ]
+    }
+  ],
+  "wallpapers": {
+    "dark": {
+      "home_wallpaper_0.jpg": {
+        "size": [
+          2160,
+          2160
+        ],
+        "bytes": 521745
+      },
+      "home_wallpaper_1.jpg": {
+        "size": [
+          2160,
+          2160
+        ],
+        "bytes": 614956
+      },
+      "home_dark_wallpaper_0.jpg": {
+        "size": [
+          2160,
+          2160
+        ],
+        "bytes": 521745
+      },
+      "unlock_wallpaper_0.jpg": {
+        "size": [
+          1080,
+          2160
+        ],
+        "bytes": 280722
+      },
+      "unlock_wallpaper_1.jpg": {
+        "size": [
+          1080,
+          2160
+        ],
+        "bytes": 316959
+      }
+    },
+    "light": {
+      "home_wallpaper_0.jpg": {
+        "size": [
+          2160,
+          2160
+        ],
+        "bytes": 555301
+      },
+      "home_wallpaper_1.jpg": {
+        "size": [
+          2160,
+          2160
+        ],
+        "bytes": 579340
+      },
+      "unlock_wallpaper_0.jpg": {
+        "size": [
+          1080,
+          2160
+        ],
+        "bytes": 320630
+      },
+      "unlock_wallpaper_1.jpg": {
+        "size": [
+          1080,
+          2160
+        ],
+        "bytes": 296939
+      }
+    },
+    "adaptive": {
+      "home_wallpaper_0.jpg": {
+        "size": [
+          2160,
+          2160
+        ],
+        "bytes": 555301
+      },
+      "home_wallpaper_1.jpg": {
+        "size": [
+          2160,
+          2160
+        ],
+        "bytes": 579340
+      },
+      "home_dark_wallpaper_0.jpg": {
+        "size": [
+          2160,
+          2160
+        ],
+        "bytes": 521745
+      },
+      "home_dark_wallpaper_1.jpg": {
+        "size": [
+          2160,
+          2160
+        ],
+        "bytes": 614956
+      },
+      "unlock_wallpaper_0.jpg": {
+        "size": [
+          1080,
+          2160
+        ],
+        "bytes": 320630
+      },
+      "unlock_wallpaper_1.jpg": {
+        "size": [
+          1080,
+          2160
+        ],
+        "bytes": 280722
+      }
+    }
+  },
+  "lockscreen": {
+    "dark": {
+      "mode": "dark",
+      "bgBytes": 319681,
+      "crestTopY": 779,
+      "lockIconY": 433,
+      "dateY": 509,
+      "clockCenterY": 695,
+      "depthRect": [
+        236,
+        763,
+        529,
+        117
+      ],
+      "digitWidths": {
+        "0": 222,
+        "1": 154,
+        "2": 209,
+        "3": 213,
+        "4": 221,
+        "5": 207,
+        "6": 214,
+        "7": 195,
+        "8": 214,
+        "9": 214,
+        ":": 113
+      },
+      "flashlightButtonRect": [
+        67,
+        2015,
+        138,
+        138
+      ],
+      "cameraButtonRect": [
+        875,
+        2015,
+        138,
+        138
+      ],
+      "fingerprintHaloCenter": [
+        540,
+        2106
+      ]
+    },
+    "light": {
+      "mode": "light",
+      "bgBytes": 348185,
+      "crestTopY": 650,
+      "lockIconY": 326,
+      "dateY": 402,
+      "clockCenterY": 588,
+      "depthRect": [
+        177,
+        634,
+        664,
+        139
+      ],
+      "digitWidths": {
+        "0": 222,
+        "1": 154,
+        "2": 209,
+        "3": 213,
+        "4": 221,
+        "5": 207,
+        "6": 214,
+        "7": 195,
+        "8": 214,
+        "9": 214,
+        ":": 113
+      },
+      "flashlightButtonRect": [
+        67,
+        2015,
+        138,
+        138
+      ],
+      "cameraButtonRect": [
+        875,
+        2015,
+        138,
+        138
+      ],
+      "fingerprintHaloCenter": [
+        540,
+        2106
+      ]
+    }
+  },
+  "iconsCount": 121,
+  "iconRecords": [
+    {
+      "file": "com.android.contacts.activities.DialtactsActivity.png",
+      "package": "com.android.contacts.activities.DialtactsActivity",
+      "label": "Phone",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33246
+    },
+    {
+      "file": "com.android.contacts.activities.PeopleActivity.png",
+      "package": "com.android.contacts.activities.PeopleActivity",
+      "label": "Contacts",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32916
+    },
+    {
+      "file": "com.android.contacts.png",
+      "package": "com.android.contacts",
+      "label": "Contacts (Pkg)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32916
+    },
+    {
+      "file": "com.android.phone.png",
+      "package": "com.android.phone",
+      "label": "Dialer",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33246
+    },
+    {
+      "file": "com.android.mms.png",
+      "package": "com.android.mms",
+      "label": "Messages",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32968
+    },
+    {
+      "file": "com.huawei.camera.png",
+      "package": "com.huawei.camera",
+      "label": "Camera",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36625
+    },
+    {
+      "file": "com.android.gallery3d.png",
+      "package": "com.android.gallery3d",
+      "label": "Gallery",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36407
+    },
+    {
+      "file": "com.huawei.photos.png",
+      "package": "com.huawei.photos",
+      "label": "Photos (HW)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36407
+    },
+    {
+      "file": "com.android.settings.png",
+      "package": "com.android.settings",
+      "label": "Settings",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 40379
+    },
+    {
+      "file": "com.android.calendar.png",
+      "package": "com.android.calendar",
+      "label": "Calendar",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32073
+    },
+    {
+      "file": "com.huawei.calendar.png",
+      "package": "com.huawei.calendar",
+      "label": "Calendar (HW)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32073
+    },
+    {
+      "file": "com.android.deskclock.png",
+      "package": "com.android.deskclock",
+      "label": "Clock",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 41039
+    },
+    {
+      "file": "com.huawei.deskclock.png",
+      "package": "com.huawei.deskclock",
+      "label": "Clock (HW)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 41039
+    },
+    {
+      "file": "com.huawei.calculator.png",
+      "package": "com.huawei.calculator",
+      "label": "Calculator",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32306
+    },
+    {
+      "file": "com.android.calculator2.png",
+      "package": "com.android.calculator2",
+      "label": "Calculator (AOSP)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32306
+    },
+    {
+      "file": "com.huawei.hidisk.png",
+      "package": "com.huawei.hidisk",
+      "label": "Files",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29700
+    },
+    {
+      "file": "com.huawei.filemanager.png",
+      "package": "com.huawei.filemanager",
+      "label": "File Manager",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29700
+    },
+    {
+      "file": "com.android.mediacenter.png",
+      "package": "com.android.mediacenter",
+      "label": "Music",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33119
+    },
+    {
+      "file": "com.huawei.music.png",
+      "package": "com.huawei.music",
+      "label": "Music (HW)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33119
+    },
+    {
+      "file": "com.huawei.himovie.overseas.png",
+      "package": "com.huawei.himovie.overseas",
+      "label": "Video",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31258
+    },
+    {
+      "file": "com.huawei.himovie.png",
+      "package": "com.huawei.himovie",
+      "label": "Video (CN)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31258
+    },
+    {
+      "file": "com.android.browser.png",
+      "package": "com.android.browser",
+      "label": "Browser",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 35607
+    },
+    {
+      "file": "com.huawei.browser.png",
+      "package": "com.huawei.browser",
+      "label": "Huawei Browser",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 35607
+    },
+    {
+      "file": "com.android.email.png",
+      "package": "com.android.email",
+      "label": "Email",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31979
+    },
+    {
+      "file": "com.huawei.email.png",
+      "package": "com.huawei.email",
+      "label": "Email (HW)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31979
+    },
+    {
+      "file": "com.example.android.notepad.png",
+      "package": "com.example.android.notepad",
+      "label": "Notepad",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29666
+    },
+    {
+      "file": "com.huawei.notepad.png",
+      "package": "com.huawei.notepad",
+      "label": "Notepad (HW)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29666
+    },
+    {
+      "file": "com.huawei.android.totemweather.png",
+      "package": "com.huawei.android.totemweather",
+      "label": "Weather",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33472
+    },
+    {
+      "file": "com.android.soundrecorder.png",
+      "package": "com.android.soundrecorder",
+      "label": "Recorder",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29753
+    },
+    {
+      "file": "com.huawei.soundrecorder.png",
+      "package": "com.huawei.soundrecorder",
+      "label": "Recorder (HW)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29753
+    },
+    {
+      "file": "com.huawei.compass.png",
+      "package": "com.huawei.compass",
+      "label": "Compass",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 39460
+    },
+    {
+      "file": "com.huawei.mirror.png",
+      "package": "com.huawei.mirror",
+      "label": "Mirror",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 35448
+    },
+    {
+      "file": "com.huawei.android.thememanager.png",
+      "package": "com.huawei.android.thememanager",
+      "label": "Themes",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 37073
+    },
+    {
+      "file": "com.huawei.appmarket.png",
+      "package": "com.huawei.appmarket",
+      "label": "AppGallery",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31547
+    },
+    {
+      "file": "com.huawei.systemmanager.png",
+      "package": "com.huawei.systemmanager",
+      "label": "Optimizer",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33303
+    },
+    {
+      "file": "com.huawei.health.png",
+      "package": "com.huawei.health",
+      "label": "Health",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31852
+    },
+    {
+      "file": "com.huawei.wallet.png",
+      "package": "com.huawei.wallet",
+      "label": "Wallet",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29941
+    },
+    {
+      "file": "com.huawei.hicloud.png",
+      "package": "com.huawei.hicloud",
+      "label": "Cloud",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31850
+    },
+    {
+      "file": "com.huawei.android.ds.png",
+      "package": "com.huawei.android.ds",
+      "label": "Cloud Drive",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31850
+    },
+    {
+      "file": "com.huawei.gameassistant.png",
+      "package": "com.huawei.gameassistant",
+      "label": "Game Suite",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33388
+    },
+    {
+      "file": "com.huawei.gamebox.png",
+      "package": "com.huawei.gamebox",
+      "label": "GameCenter",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33388
+    },
+    {
+      "file": "com.huawei.hwread.dz.png",
+      "package": "com.huawei.hwread.dz",
+      "label": "Books",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29984
+    },
+    {
+      "file": "com.huawei.reader.png",
+      "package": "com.huawei.reader",
+      "label": "Huawei Books",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29984
+    },
+    {
+      "file": "com.huawei.smarthome.png",
+      "package": "com.huawei.smarthome",
+      "label": "AI Life",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32708
+    },
+    {
+      "file": "com.huawei.myhuawei.png",
+      "package": "com.huawei.myhuawei",
+      "label": "My HUAWEI",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34126
+    },
+    {
+      "file": "com.huawei.tips.png",
+      "package": "com.huawei.tips",
+      "label": "Tips",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33118
+    },
+    {
+      "file": "com.huawei.membercenter.png",
+      "package": "com.huawei.membercenter",
+      "label": "Member Center",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32078
+    },
+    {
+      "file": "com.huawei.android.remotecontroller.png",
+      "package": "com.huawei.android.remotecontroller",
+      "label": "Smart Remote",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33374
+    },
+    {
+      "file": "com.huawei.KoBackup.png",
+      "package": "com.huawei.KoBackup",
+      "label": "Backup",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36114
+    },
+    {
+      "file": "com.huawei.hwid.png",
+      "package": "com.huawei.hwid",
+      "label": "HUAWEI ID",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33583
+    },
+    {
+      "file": "com.huawei.scanner.png",
+      "package": "com.huawei.scanner",
+      "label": "AI Lens",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34663
+    },
+    {
+      "file": "com.huawei.search.png",
+      "package": "com.huawei.search",
+      "label": "Petal Search",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 37410
+    },
+    {
+      "file": "com.huawei.maps.app.png",
+      "package": "com.huawei.maps.app",
+      "label": "Petal Maps",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34484
+    },
+    {
+      "file": "com.huawei.screenrecorder.png",
+      "package": "com.huawei.screenrecorder",
+      "label": "Screen Recorder",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31959
+    },
+    {
+      "file": "com.huawei.android.findmyphone.png",
+      "package": "com.huawei.android.findmyphone",
+      "label": "Find Device",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 41016
+    },
+    {
+      "file": "com.huawei.android.FMRadio.png",
+      "package": "com.huawei.android.FMRadio",
+      "label": "FM Radio",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33050
+    },
+    {
+      "file": "com.huawei.parentcontrol.png",
+      "package": "com.huawei.parentcontrol",
+      "label": "Digital Balance",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32747
+    },
+    {
+      "file": "com.huawei.vassistant.png",
+      "package": "com.huawei.vassistant",
+      "label": "Celia",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32410
+    },
+    {
+      "file": "com.huawei.meetime.png",
+      "package": "com.huawei.meetime",
+      "label": "MeeTime",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30276
+    },
+    {
+      "file": "com.huawei.hitouch.png",
+      "package": "com.huawei.hitouch",
+      "label": "HiTouch",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34241
+    },
+    {
+      "file": "com.huawei.clone.png",
+      "package": "com.huawei.clone",
+      "label": "Phone Clone",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30405
+    },
+    {
+      "file": "com.hicloud.android.clone.png",
+      "package": "com.hicloud.android.clone",
+      "label": "Clone (Legacy)",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30405
+    },
+    {
+      "file": "com.android.stk.png",
+      "package": "com.android.stk",
+      "label": "SIM Toolkit",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30096
+    },
+    {
+      "file": "com.android.documentsui.png",
+      "package": "com.android.documentsui",
+      "label": "Downloads",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33116
+    },
+    {
+      "file": "com.huawei.fastapp.png",
+      "package": "com.huawei.fastapp",
+      "label": "Quick Apps",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33328
+    },
+    {
+      "file": "com.huawei.vmall.png",
+      "package": "com.huawei.vmall",
+      "label": "HUAWEI Store",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31612
+    },
+    {
+      "file": "com.huawei.skytone.png",
+      "package": "com.huawei.skytone",
+      "label": "SkyTone",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 35792
+    },
+    {
+      "file": "com.huawei.stylus.mpenzone.png",
+      "package": "com.huawei.stylus.mpenzone",
+      "label": "M-Pen Zone",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33195
+    },
+    {
+      "file": "com.huawei.thermometer.png",
+      "package": "com.huawei.thermometer",
+      "label": "Thermometer",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31815
+    },
+    {
+      "file": "com.huawei.privatespace.png",
+      "package": "com.huawei.privatespace",
+      "label": "PrivateSpace",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33022
+    },
+    {
+      "file": "com.huawei.fans.png",
+      "package": "com.huawei.fans",
+      "label": "Community",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33920
+    },
+    {
+      "file": "com.huawei.livewallpaper.png",
+      "package": "com.huawei.livewallpaper",
+      "label": "Wallpapers",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36746
+    },
+    {
+      "file": "com.huawei.motionservice.png",
+      "package": "com.huawei.motionservice",
+      "label": "Shortcuts",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36715
+    },
+    {
+      "file": "com.huawei.securitymgr.png",
+      "package": "com.huawei.securitymgr",
+      "label": "Password Vault",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34115
+    },
+    {
+      "file": "com.huawei.works.png",
+      "package": "com.huawei.works",
+      "label": "WeLink",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36361
+    },
+    {
+      "file": "com.huawei.translator.png",
+      "package": "com.huawei.translator",
+      "label": "Translator",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32163
+    },
+    {
+      "file": "com.huawei.printservice.png",
+      "package": "com.huawei.printservice",
+      "label": "Huawei Print",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30294
+    },
+    {
+      "file": "com.huawei.pcassistant.png",
+      "package": "com.huawei.pcassistant",
+      "label": "Huawei Share",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36279
+    },
+    {
+      "file": "com.huawei.hifolder.png",
+      "package": "com.huawei.hifolder",
+      "label": "AppAdvisor",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33339
+    },
+    {
+      "file": "com.huawei.ohos.famanager.png",
+      "package": "com.huawei.ohos.famanager",
+      "label": "Service Center",
+      "category": "system",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33835
+    },
+    {
+      "file": "com.huawei.educenter.png",
+      "package": "com.huawei.educenter",
+      "label": "EduCenter",
+      "category": "system_emui12",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33260
+    },
+    {
+      "file": "com.huawei.ar.measure.png",
+      "package": "com.huawei.ar.measure",
+      "label": "AR Measure",
+      "category": "system_emui12",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31712
+    },
+    {
+      "file": "com.huawei.welinknow.png",
+      "package": "com.huawei.welinknow",
+      "label": "Link Now",
+      "category": "system_emui12",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34642
+    },
+    {
+      "file": "com.whatsapp.png",
+      "package": "com.whatsapp",
+      "label": "WhatsApp",
+      "category": "priority",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 35942
+    },
+    {
+      "file": "org.telegram.messenger.png",
+      "package": "org.telegram.messenger",
+      "label": "Telegram",
+      "category": "priority",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 37161
+    },
+    {
+      "file": "com.spotify.music.png",
+      "package": "com.spotify.music",
+      "label": "Spotify",
+      "category": "priority",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 35717
+    },
+    {
+      "file": "com.android.chrome.png",
+      "package": "com.android.chrome",
+      "label": "Chrome",
+      "category": "priority",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31702
+    },
+    {
+      "file": "com.google.android.youtube.png",
+      "package": "com.google.android.youtube",
+      "label": "YouTube",
+      "category": "priority",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30792
+    },
+    {
+      "file": "com.google.android.gm.png",
+      "package": "com.google.android.gm",
+      "label": "Gmail",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 27850
+    },
+    {
+      "file": "com.google.android.apps.maps.png",
+      "package": "com.google.android.apps.maps",
+      "label": "Google Maps",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34902
+    },
+    {
+      "file": "com.google.android.apps.photos.png",
+      "package": "com.google.android.apps.photos",
+      "label": "Google Photos",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36452
+    },
+    {
+      "file": "com.google.android.apps.docs.png",
+      "package": "com.google.android.apps.docs",
+      "label": "Google Drive",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29597
+    },
+    {
+      "file": "com.android.vending.png",
+      "package": "com.android.vending",
+      "label": "Play Store",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30379
+    },
+    {
+      "file": "com.google.android.googlequicksearchbox.png",
+      "package": "com.google.android.googlequicksearchbox",
+      "label": "Google",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33103
+    },
+    {
+      "file": "com.google.android.keep.png",
+      "package": "com.google.android.keep",
+      "label": "Google Keep",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33120
+    },
+    {
+      "file": "com.google.android.apps.tachyon.png",
+      "package": "com.google.android.apps.tachyon",
+      "label": "Google Meet",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30028
+    },
+    {
+      "file": "com.google.android.apps.translate.png",
+      "package": "com.google.android.apps.translate",
+      "label": "Translate",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32030
+    },
+    {
+      "file": "com.google.android.apps.docs.editors.docs.png",
+      "package": "com.google.android.apps.docs.editors.docs",
+      "label": "Google Docs",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29437
+    },
+    {
+      "file": "com.google.android.apps.youtube.music.png",
+      "package": "com.google.android.apps.youtube.music",
+      "label": "YT Music",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 35779
+    },
+    {
+      "file": "com.google.android.calendar.png",
+      "package": "com.google.android.calendar",
+      "label": "G Calendar",
+      "category": "google",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32112
+    },
+    {
+      "file": "com.instagram.android.png",
+      "package": "com.instagram.android",
+      "label": "Instagram",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34828
+    },
+    {
+      "file": "com.twitter.android.png",
+      "package": "com.twitter.android",
+      "label": "X",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 38473
+    },
+    {
+      "file": "com.zhiliaoapp.musically.png",
+      "package": "com.zhiliaoapp.musically",
+      "label": "TikTok",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34554
+    },
+    {
+      "file": "com.discord.png",
+      "package": "com.discord",
+      "label": "Discord",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30785
+    },
+    {
+      "file": "com.reddit.frontpage.png",
+      "package": "com.reddit.frontpage",
+      "label": "Reddit",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34555
+    },
+    {
+      "file": "com.netflix.mediaclient.png",
+      "package": "com.netflix.mediaclient",
+      "label": "Netflix",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30305
+    },
+    {
+      "file": "notion.id.png",
+      "package": "notion.id",
+      "label": "Notion",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31078
+    },
+    {
+      "file": "com.github.android.png",
+      "package": "com.github.android",
+      "label": "GitHub",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34399
+    },
+    {
+      "file": "com.Slack.png",
+      "package": "com.Slack",
+      "label": "Slack",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 29253
+    },
+    {
+      "file": "com.linkedin.android.png",
+      "package": "com.linkedin.android",
+      "label": "LinkedIn",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34741
+    },
+    {
+      "file": "com.ubercab.png",
+      "package": "com.ubercab",
+      "label": "Uber",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30271
+    },
+    {
+      "file": "us.zoom.videomeetings.png",
+      "package": "us.zoom.videomeetings",
+      "label": "Zoom",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 30559
+    },
+    {
+      "file": "org.thoughtcrime.securesms.png",
+      "package": "org.thoughtcrime.securesms",
+      "label": "Signal",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 35259
+    },
+    {
+      "file": "org.videolan.vlc.png",
+      "package": "org.videolan.vlc",
+      "label": "VLC",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32136
+    },
+    {
+      "file": "com.niksoftware.snapseed.png",
+      "package": "com.niksoftware.snapseed",
+      "label": "Snapseed",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 34047
+    },
+    {
+      "file": "com.shazam.android.png",
+      "package": "com.shazam.android",
+      "label": "Shazam",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36192
+    },
+    {
+      "file": "org.mozilla.firefox.png",
+      "package": "org.mozilla.firefox",
+      "label": "Firefox",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 36405
+    },
+    {
+      "file": "com.brave.browser.png",
+      "package": "com.brave.browser",
+      "label": "Brave",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 31656
+    },
+    {
+      "file": "com.microsoft.office.outlook.png",
+      "package": "com.microsoft.office.outlook",
+      "label": "Outlook",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 35846
+    },
+    {
+      "file": "com.duolingo.png",
+      "package": "com.duolingo",
+      "label": "Duolingo",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 33195
+    },
+    {
+      "file": "com.strava.png",
+      "package": "com.strava",
+      "label": "Strava",
+      "category": "thirdparty",
+      "size": [
+        192,
+        192
+      ],
+      "bytes": 32774
+    }
+  ],
+  "systemModules": [
+    "com.android.calendar",
+    "com.android.contacts",
+    "com.android.deskclock",
+    "com.android.gallery3d",
+    "com.android.incallui",
+    "com.android.mediacenter",
+    "com.android.mms",
+    "com.android.phone",
+    "com.android.server.telecom",
+    "com.android.settings",
+    "com.android.systemui",
+    "com.huawei.android.launcher",
+    "com.huawei.calculator",
+    "com.huawei.hidisk",
+    "com.huawei.mediacontroller",
+    "com.huawei.phone.recorder",
+    "framework-res",
+    "framework-res-hwext"
+  ],
+  "previews": [
+    "cover.jpg",
+    "icon_small.jpg",
+    "icon_small_1.jpg",
+    "preview_unlock_0.jpg",
+    "preview_unlock_1.jpg",
+    "preview_widget_0.jpg",
+    "preview_widget_1.jpg",
+    "preview_icons_0.jpg",
+    "preview_systemui_0.jpg",
+    "preview_contacts_0.jpg",
+    "preview_contacts_1.jpg",
+    "preview_contacts_2.jpg"
+  ],
+  "extras": [
+    {
+      "path": "extras/telegram/EMUI27_LiquidGlass_Dark.attheme",
+      "bytes": 4082,
+      "sha256": "9fb9218d61277357cf10306b789f7b97b6aeb646372ab9478289fb8e5961a8c7"
+    },
+    {
+      "path": "extras/telegram/EMUI27_LiquidGlass_Light.attheme",
+      "bytes": 4093,
+      "sha256": "f16d9f397ce61469518c5f44ba18b6549c68b1f3116237c71bf1b5979db942a3"
+    },
+    {
+      "path": "extras/whatsapp/whatsapp_bg_dark_1080x2340.jpg",
+      "bytes": 65243,
+      "sha256": "c636b2a87cfca26a849767656fd7e5d45c6375e1d738da8fc77faea2a8babf2b"
+    },
+    {
+      "path": "extras/whatsapp/whatsapp_bg_light_1080x2340.jpg",
+      "bytes": 68668,
+      "sha256": "6710cffb67fcd2121ec78471f49cc59377707fbc9e74235c864efd2c21482ff2"
+    },
+    {
+      "path": "extras/widgets/widget_clock_dark.png",
+      "bytes": 15888,
+      "sha256": "837230c5d8dc58873a840fb84f9be7c14e9e587657d802461ee569eb66bd0d5e"
+    },
+    {
+      "path": "extras/widgets/widget_weather_dark.png",
+      "bytes": 15871,
+      "sha256": "40abe7dff0212d5593898875b8fe911533ad6b9f73c1857bd017bef21fa32cb9"
+    },
+    {
+      "path": "extras/widgets/widget_battery_dark.png",
+      "bytes": 15851,
+      "sha256": "82059e6730355428b0f3e02094f1bd8a5641275624e8e91933dc4c0474747da2"
+    },
+    {
+      "path": "extras/widgets/widget_music_dark.png",
+      "bytes": 17087,
+      "sha256": "91e45770a62807bad22bca9bfee492c79d8486ff472749dc219b79605c576907"
+    },
+    {
+      "path": "extras/widgets/widget_clock_light.png",
+      "bytes": 10123,
+      "sha256": "75b6622c698938802363851f4bf0a9d1e5ecd35441266d274e322d64f3131f58"
+    },
+    {
+      "path": "extras/widgets/widget_weather_light.png",
+      "bytes": 10180,
+      "sha256": "7ac22eda1b9a7543eac580ad4faa8ee333f2cf389ef6446cfca2235a91b93523"
+    },
+    {
+      "path": "extras/widgets/widget_battery_light.png",
+      "bytes": 10547,
+      "sha256": "6f28a1709f60e5ef546188a0b8d010a54b469893b4b0ec8ed45f5c5b4be63460"
+    },
+    {
+      "path": "extras/widgets/widget_music_light.png",
+      "bytes": 11349,
+      "sha256": "d2256995bbf1cbabfc83653520a04d0b031aab23209d442e0e6367b835f6c3c9"
+    },
+    {
+      "path": "extras/widgets/kwgt_blueprints.json",
+      "bytes": 3535,
+      "sha256": "43d4ac64f9671dea90eed74e5c9e7f7c303234b6b7a2c094748e6cd89ed6ce68"
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  EMUI OS 27 — Liquid Glass Edition (Light Mode)
+  Target: Huawei P30 (ELE-L29/L09/L04, 1080x2340 19.5:9 OLED, optical in-display fingerprint)
+  Engine: HWThemeEngine (EMUI 12.0, supportChargingAnim=true, frameRate=30)
+
+  EMUI 12 Safe Zone Verification (1080x2340):
+    - Safe Zone 3 (Status Bar + Dewdrop): y = 0..140   -> Lock/Date starts at y = 326
+    - Safe Zone 1 (High FP):              x = 420..660, y = 1386..1804 -> No interactive hotspots
+    - Safe Zone 2 (P30 Optical FP):       x = 420..660, y = 1896..2316 -> Clear center halo only, zero hotspots
+    - Safe Zone 4 (Notifications):        y = 840..1760 -> Native EMUI 12 frosted notification cards
+    - Left Shortcut (Flashlight soft-light): center (136, #screen_height-256), r=69 -> x=67..205 (215px clear of FP!)
+    - Right Shortcut (Secure Camera):        center (944, #screen_height-256), r=69 -> x=875..1013 (215px clear of FP!)
+-->
+<Lockscreen version="1" frameRate="30" vibrate="false" displayDesktop="true" screenWidth="1080" id="2026120402" chargeAnimTime="7">
+    <!-- Enable native EMUI 12 lock-screen notification cards inside Safe Zone 4 -->
+    <Var name="notification" expression="1" />
+    <!-- Mutable soft-light screen-torch toggle (NOTE: EMUI 12 HWThemeEngine blocks direct LED torch intent) -->
+    <Var name="torch_on" expression="0" />
+    <!-- Depth effect toggle (1 = active, 0 = flat clock) -->
+    <Var name="depth_enabled" expression="1" />
+
+    <!-- Layer 1: Native 1080x2340 Liquid Glass Wallpaper -->
+    <Image x="0" y="0" w="#screen_width" h="#screen_height" src="bg_lock.jpg" scaleType="center_crop" isBackground="true" />
+
+    <!-- Layer 2: Subtle Low-Power Ambient Refraction Sheen -->
+    <Image x="0" y="0" w="#screen_width" h="#screen_height" src="ambient_sheen.png" scaleType="fit_xy" alpha="90">
+        <AlphaAnimation repeat="0" delay="400">
+            <Alpha a="40" time="0" />
+            <Alpha a="185" time="3600" />
+            <Alpha a="40" time="7200" />
+        </AlphaAnimation>
+    </Image>
+
+    <!-- Layer 3: Lock Icon, Dynamic Date & Oversized Liquid Glass Clock -->
+    <Group x="0" y="#unlocker.move_y * 0.28" alpha="max(0, 255 - abs(#unlocker.move_y) * 0.65)">
+        <Image x="#screen_width / 2" y="326" align="center" alignV="center" src="ic_lock.png" />
+
+        <DateTime x="#screen_width / 2" y="402" align="center" alignV="center"
+                  color="#DC182233" size="48" format="EEEE, MMMM d" />
+
+        <!-- Sculpted Liquid Glass Clock Digits (behind depth_fg.png crest) -->
+        <Time x="#screen_width / 2" y="588" align="center" alignV="center"
+              src="time/t.png" space="-6" />
+    </Group>
+
+    <!-- Layer 4: Foreground Depth-Effect Glass Crest (overlaps lower ~18% of clock) -->
+    <Image x="177" y="634 + #unlocker.move_y * 0.14" w="664" h="139"
+           src="depth_fg.png" visibility="eq(#depth_enabled, 1) * eq(#charge_anim, 0)" />
+
+    <!-- Layer 5: Persistent Subtle Charging Status Pill (while locked & plugged in) -->
+    <Group x="#screen_width / 2" y="806" visibility="eq(#charge_anim, 0)">
+        <Group category="Charging">
+            <Image x="0" y="0" align="center" alignV="center" src="charge_pill_bg.png" />
+            <Text x="0" y="0" align="center" alignV="center" color="#FF007AFF" size="34"
+                  format="Charging · %d%%" paras="#battery_level" />
+        </Group>
+        <Group category="BatteryFull">
+            <Image x="0" y="0" align="center" alignV="center" src="charge_pill_bg.png" />
+            <Text x="0" y="0" align="center" alignV="center" color="#FF1FA84C" size="34"
+                  text="Charged · 100%" />
+        </Group>
+        <Group category="BatteryLow">
+            <Image x="0" y="0" align="center" alignV="center" src="charge_pill_bg.png" />
+            <Text x="0" y="0" align="center" alignV="center" color="#FFFFB340" size="34"
+                  format="Low Battery · %d%%" paras="#battery_level" />
+        </Group>
+    </Group>
+
+    <!-- Layer 6: Decorative Non-Interactive Optical Fingerprint Halo (Huawei P30 Safe Zone 2) -->
+    <!-- Center strictly transparent; zero tap/slide hotspots inside x=420..660 -->
+    <Group x="#screen_width / 2" y="#screen_height - 234"
+           visibility="eq(#charge_anim, 0) * eq(#torch_on, 0)"
+           alpha="max(0, 210 - abs(#unlocker.move_y) * 0.9)">
+        <Image x="0" y="0" align="center" alignV="center" src="fp_halo_outer.png">
+            <AlphaAnimation repeat="0">
+                <Alpha a="140" time="0" />
+                <Alpha a="235" time="2200" />
+                <Alpha a="140" time="4400" />
+            </AlphaAnimation>
+        </Image>
+        <Image x="0" y="0" align="center" alignV="center" src="fp_halo_inner.png" alpha="165" />
+    </Group>
+
+    <!-- Layer 7: Minimalist Floating Home Indicator Pill & Subtle Unlock Prompt -->
+    <Group visibility="eq(#charge_anim, 0) * eq(#torch_on, 0)"
+           alpha="max(0, 220 - abs(#unlocker.move_y) * 0.85)">
+        <Text x="#screen_width / 2" y="#screen_height - 88" align="center" alignV="center"
+              color="#AD2D3B52" size="28" text="Swipe up to unlock" />
+        <Image x="#screen_width / 2" y="#screen_height - 40" align="center" alignV="center" src="home_bar.png" />
+    </Group>
+
+    <!-- Layer 8: Full-Screen Vertical Slide Unlocker (must precede shortcut buttons or yield cleanly) -->
+    <Unlocker name="unlocker" bounceInitSpeed="2000" bounceAcceleration="3000">
+        <StartPoint x="220" y="180" w="640" h="#screen_height - 540" />
+        <EndPoint x="220" y="-280" w="640" h="240">
+            <Path x="0" y="0" w="#screen_width" h="#screen_height">
+                <Position x="0" y="0" />
+                <Position x="0" y="-260" />
+            </Path>
+        </EndPoint>
+    </Unlocker>
+
+    <!-- Layer 9: Soft-Light Screen-Torch Fallback Overlay (toggled by left flashlight glass pill) -->
+    <Group visibility="eq(#torch_on, 1)">
+        <Image x="0" y="0" w="#screen_width" h="#screen_height" src="screen_torch_overlay.png" scaleType="fit_xy" />
+        <Text x="#screen_width / 2" y="#screen_height - 390" align="center" alignV="center"
+              color="#CC1A2434" size="32" text="Soft-Light Screen Torch · Tap button to turn off" />
+    </Group>
+
+    <!-- Layer 10: Floating Liquid Glass Shortcuts (strictly outside FP Safe Zones 1 & 2) -->
+    <!-- Left: Flashlight Soft-Light Toggle (x=67..205) -->
+    <Button name="btn_flashlight" x="67" y="#screen_height - 325" w="138" h="138"
+            visibility="eq(#charge_anim, 0)">
+        <Normal>
+            <Image x="67" y="#screen_height - 325" src="btn_flashlight_off.png" visibility="eq(#torch_on, 0)" />
+            <Image x="67" y="#screen_height - 325" src="btn_flashlight_on.png" visibility="eq(#torch_on, 1)" />
+        </Normal>
+        <Pressed>
+            <Image x="67" y="#screen_height - 325" src="btn_flashlight_on.png" />
+        </Pressed>
+        <Triggers>
+            <Trigger action="up">
+                <VariableCommand name="torch_on" expression="1 - #torch_on" />
+            </Trigger>
+        </Triggers>
+    </Button>
+
+    <!-- Right: Secure Camera Shortcut (x=875..1013; NO unlock command per Huawei EMUI 12 security spec) -->
+    <Button name="btn_camera" x="875" y="#screen_height - 325" w="138" h="138"
+            visibility="eq(#charge_anim, 0) * eq(#torch_on, 0)">
+        <Normal>
+            <Image x="875" y="#screen_height - 325" src="btn_camera.png" />
+        </Normal>
+        <Pressed>
+            <Image x="875" y="#screen_height - 325" src="btn_camera_press.png" />
+        </Pressed>
+        <Triggers>
+            <Trigger action="up">
+                <IntentCommand action="android.media.action.STILL_IMAGE_CAMERA_SECURE" />
+            </Trigger>
+        </Triggers>
+    </Button>
+
+    <!-- Layer 11: EMUI 11/12 Native New Charging Animation (parsed last for top layer, <= 9s) -->
+    <Group visibility="eq(#charge_anim, 1)">
+        <Image x="0" y="0" w="#screen_width" h="#screen_height" src="charge_scrim.png" scaleType="fit_xy" />
+
+        <!-- Pulsing Optical Caustic Glow -->
+        <Image x="#screen_width / 2" y="#screen_height / 2 - 40" align="center" alignV="center" src="charge_glow.png">
+            <AlphaAnimation repeat="0">
+                <Alpha a="90" time="0" />
+                <Alpha a="235" time="1400" />
+                <Alpha a="90" time="2800" />
+            </AlphaAnimation>
+        </Image>
+
+        <!-- Low/Standard Charging Ring (battery <= 20% or standard wired/wireless) -->
+        <Image x="#screen_width / 2" y="#screen_height / 2 - 40" align="center" alignV="center"
+               pivotX="230" pivotY="230" src="charge_ring_normal.png"
+               visibility="eq(#charge_type_value, 2) + le(#battery_level, 20)">
+            <RotationAnimation repeat="0">
+                <Rotation angle="0" time="0" />
+                <Rotation angle="360" time="4200" />
+            </RotationAnimation>
+        </Image>
+
+        <!-- Wired Fast / SuperCharge Liquid Glass Ring (battery > 20%) -->
+        <Image x="#screen_width / 2" y="#screen_height / 2 - 40" align="center" alignV="center"
+               pivotX="230" pivotY="230" src="charge_ring_super.png"
+               visibility="eq(#charge_type_value, 1) * gt(#battery_level, 20)">
+            <RotationAnimation repeat="0">
+                <Rotation angle="0" time="0" />
+                <Rotation angle="360" time="3200" />
+            </RotationAnimation>
+        </Image>
+
+        <!-- Numeric Battery Level & Charge Info -->
+        <Text x="#screen_width / 2" y="#screen_height / 2 - 58" align="center" alignV="center"
+              color="#FFF5F8FF" size="108" format="%d%%" paras="#battery_level" />
+        <Text x="#screen_width / 2" y="#screen_height / 2 + 26" align="center" alignV="center"
+              color="#CC8CE8FF" size="34" text="#charge_info" />
+        <Text x="#screen_width / 2" y="#screen_height / 2 + 262" align="center" alignV="center"
+              color="#B8D4E6FF" size="30" text="Wireless Charging" visibility="eq(#charge_type_value, 2)" />
+        <Text x="#screen_width / 2" y="#screen_height / 2 + 262" align="center" alignV="center"
+              color="#B89FF2C8" size="30" text="HUAWEI SuperCharge · Max 22.5W" visibility="eq(#charge_type_value, 1)" />
+
+        <!-- Dismiss charging animation on tap per EMUI 12 interaction rule -->
+        <Button x="0" y="0" w="#screen_width" h="#screen_height">
+            <Triggers>
+                <Trigger action="up" />
+            </Triggers>
+        </Button>
+    </Group>
+</Lockscreen>

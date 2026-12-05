@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.android.mediacenter (dark) -->
+<resources>
+    <color name="music_background">#FF05070B</color>
+    <color name="music_card_bg">#CC161E2E</color>
+    <color name="music_accent">#FFFF4D73</color>
+    <color name="emui_accent">#FF3B99FF</color>
+</resources>

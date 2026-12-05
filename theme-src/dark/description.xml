@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HwTheme>
+    <title>EMUI 27 Liquid Glass Dark</title>
+    <title-cn>液态玻璃27深色版</title-cn>
+    <author>EMUI 27 Studio</author>
+    <designer>EMUI 27 Studio</designer>
+    <screen>FHD</screen>
+    <version>12.0.0</version>
+    <font>Default</font>
+    <font-cn>默认</font-cn>
+    <wallpaper-dark>true</wallpaper-dark>
+    <briefinfo>Dark Liquid Glass edition for Huawei P30 (EMUI 12.0). Features OLED obsidian glass depth-effect lock screen, SuperCharge charging animation, sculpted continuous-squircle icons, frosted Control Panel &amp; notification blur tokens, and compiled binary 9-patch system UI assets.</briefinfo>
+</HwTheme>

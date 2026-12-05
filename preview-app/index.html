@@ -1,0 +1,595 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EMUI OS 27 — Liquid Glass Edition · Huawei P30 Live Preview</title>
+  <link rel="stylesheet" href="./tokens/tokens.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Floating Glass Top Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">27</div>
+        <div>
+          <div class="brand-title">EMUI OS 27 <span class="brand-sub">Liquid Glass</span></div>
+          <div class="brand-meta">Huawei P30 · EMUI 12.0 · 1080×2340 OLED</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Showcase sections">
+        <button class="nav-tab active" data-tab="simulator" role="tab">P30 Simulator</button>
+        <button class="nav-tab" data-tab="icons" role="tab">Icons <span class="pill-count" id="nav-icon-count">110</span></button>
+        <button class="nav-tab" data-tab="design" role="tab">Design System</button>
+        <button class="nav-tab" data-tab="compat" role="tab">Compatibility &amp; Apps</button>
+        <button class="nav-tab" data-tab="packages" role="tab">.hwt Packages</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="qa-badge" id="qa-badge" title="Automated EMUI 12 compliance checks">227/227 PASS</span>
+        <div class="mode-switch" role="group" aria-label="Theme appearance">
+          <button class="mode-btn active" data-mode="dark">Dark</button>
+          <button class="mode-btn" data-mode="light">Light</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ═══════════════ TAB 1: INTERACTIVE HUAWEI P30 SIMULATOR ═══════════════ -->
+    <section class="view active" id="view-simulator">
+      <div class="sim-layout">
+        <!-- Left control rail -->
+        <aside class="glass-card rail rail-left">
+          <h2 class="rail-heading">Device Screens</h2>
+          <div class="screen-list" role="tablist">
+            <button class="screen-btn active" data-screen="lock">
+              <span class="sb-dot sb-blue"></span>
+              <span><strong>Lock Screen</strong><small>Depth clock, pills &amp; charging</small></span>
+            </button>
+            <button class="screen-btn" data-screen="home0">
+              <span class="sb-dot sb-cyan"></span>
+              <span><strong>Home Screen · Page 1</strong><small>Glass widgets, 4×4 icons &amp; dock</small></span>
+            </button>
+            <button class="screen-btn" data-screen="home1">
+              <span class="sb-dot sb-violet"></span>
+              <span><strong>Home Screen · Page 2</strong><small>EMUI 12 Large Folder &amp; music</small></span>
+            </button>
+            <button class="screen-btn" data-screen="control">
+              <span class="sb-dot sb-green"></span>
+              <span><strong>Control Panel</strong><small>Native blur, thumbs &amp; audio</small></span>
+            </button>
+            <button class="screen-btn" data-screen="notifs">
+              <span class="sb-dot sb-amber"></span>
+              <span><strong>Notification Shade</strong><small>Frosted cards &amp; privacy</small></span>
+            </button>
+            <button class="screen-btn" data-screen="dialer">
+              <span class="sb-dot sb-rose"></span>
+              <span><strong>Phone T9 Dialer</strong><small>Real 152×167 glass PNG keys</small></span>
+            </button>
+          </div>
+
+          <div class="divider"></div>
+          <h2 class="rail-heading">Live Controls</h2>
+          <div class="toggles-col">
+            <label class="ctrl-row">
+              <span>Live System Clock</span>
+              <input type="checkbox" id="chk-live-clock" />
+            </label>
+            <label class="ctrl-row">
+              <span>Alternate Wallpaper</span>
+              <input type="checkbox" id="chk-alt-wp" />
+            </label>
+            <label class="ctrl-row">
+              <span>22.5W SuperCharge Anim</span>
+              <input type="checkbox" id="chk-charge" />
+            </label>
+            <label class="ctrl-row">
+              <span>EMUI 12 Safe Zones</span>
+              <input type="checkbox" id="chk-safezones" />
+            </label>
+            <label class="ctrl-row">
+              <span>Privacy Hide Content</span>
+              <input type="checkbox" id="chk-privacy" />
+            </label>
+            <label class="ctrl-row">
+              <span>Screen-Torch (#torch_on)</span>
+              <input type="checkbox" id="chk-torch" />
+            </label>
+          </div>
+        </aside>
+
+        <!-- Center Huawei P30 Hardware Mockup (exact 1080:2340 = 360:780 aspect!) -->
+        <div class="phone-stage">
+          <div class="p30-frame" id="p30-frame">
+            <div class="p30-side-btn p30-vol"></div>
+            <div class="p30-side-btn p30-pwr"></div>
+            <div class="p30-screen" id="p30-screen">
+              <!-- Brightness overlay driven by Control Panel slider -->
+              <div class="brightness-veil" id="brightness-veil"></div>
+              <!-- Dewdrop camera cutout -->
+              <div class="p30-dewdrop" aria-hidden="true"></div>
+              <!-- Dynamic status bar -->
+              <div class="p30-status" id="p30-status">
+                <span class="st-time" id="st-time">09:41</span>
+                <span class="st-right">
+                  <span class="st-sig" aria-label="Signal"><i></i><i></i><i></i><i></i></span>
+                  <span class="st-wifi">4G</span>
+                  <span class="st-bat"><b id="st-bat-fill"></b></span>
+                </span>
+              </div>
+
+              <!-- 1. LOCK SCREEN (real bg_lock.jpg + real sculpted t_*.png digits + real depth_fg.png!) -->
+              <div class="scr scr-lock active" id="scr-lock">
+                <img class="ls-bg" id="ls-bg" alt="Lock screen wallpaper" />
+                <div class="ls-sheen"></div>
+                <img class="ls-padlock" id="ls-padlock" alt="" />
+                <div class="ls-date" id="ls-date">Friday, December 4</div>
+                <!-- Oversized Liquid Glass clock rendered from real time/t_*.png bitmaps -->
+                <div class="ls-clock" id="ls-clock" aria-label="Lock screen clock"></div>
+                <!-- Foreground refractive crest overlapping bottom edge of clock (real depth_fg.png!) -->
+                <img class="ls-depth" id="ls-depth" alt="" />
+
+                <!-- Native EMUI 12 Frosted Notification Cards (Safe Zone 4) -->
+                <div class="ls-notifs" id="ls-notifs">
+                  <div class="ls-notif" data-notif="0">
+                    <img class="ls-n-ic" data-pkg="com.android.mms" alt="" />
+                    <div class="ls-n-body">
+                      <div class="ls-n-top"><strong>Elena Vance</strong><span>now</span></div>
+                      <p class="ls-n-msg" data-public="1 new message">The Liquid Glass prototype looks unreal on OLED.</p>
+                    </div>
+                  </div>
+                  <div class="ls-notif" data-notif="1">
+                    <img class="ls-n-ic" data-pkg="com.android.calendar" alt="" />
+                    <div class="ls-n-body">
+                      <div class="ls-n-top"><strong>Design Review · 10:30</strong><span>12m ago</span></div>
+                      <p class="ls-n-msg" data-public="Upcoming event">Studio B — P30 EMUI 12 QA walkthrough</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 22.5W SuperCharge Animation Overlay (#charge_anim) -->
+                <div class="ls-charge" id="ls-charge">
+                  <img class="ch-glow" id="ch-glow" alt="" />
+                  <img class="ch-ring" id="ch-ring" alt="" />
+                  <div class="ch-readout">
+                    <div class="ch-pct">86%</div>
+                    <div class="ch-sub">SuperCharge · 14 min</div>
+                  </div>
+                  <div class="ch-foot">HUAWEI SuperCharge · Max 22.5W · 7s anim</div>
+                </div>
+
+                <!-- Floating 138x138 Flashlight & Camera Pills (215px clear of FP!) -->
+                <button class="ls-pill ls-pill-left" id="btn-ls-torch" title="Toggle soft-light screen-torch (#torch_on)">
+                  <img id="img-ls-torch" alt="Flashlight" />
+                </button>
+                <button class="ls-pill ls-pill-right" id="btn-ls-cam" title="Launch STILL_IMAGE_CAMERA_SECURE">
+                  <img id="img-ls-cam" alt="Camera" />
+                </button>
+
+                <!-- Optical In-Display Fingerprint Halo (transparent center alpha=0!) -->
+                <button class="ls-fp" id="btn-ls-fp" title="Tap to simulate optical fingerprint unlock">
+                  <img id="img-ls-fp-outer" class="fp-outer" alt="" />
+                  <img id="img-ls-fp-inner" class="fp-inner" alt="" />
+                  <span class="fp-beam" id="fp-beam"></span>
+                </button>
+
+                <div class="ls-swipe">Swipe up to unlock</div>
+                <div class="ls-homebar"></div>
+
+                <!-- Soft-light glass screen-torch (#torch_on = 1) -->
+                <div class="ls-torch-screen" id="ls-torch-screen">
+                  <div class="torch-badge">
+                    <strong>Soft-Light Glass Torch Active</strong>
+                    <small>EMUI 12 fallback (#torch_on) · Tap anywhere to turn off</small>
+                  </div>
+                </div>
+
+                <!-- Secure Camera Modal -->
+                <div class="ls-cam-sheet" id="ls-cam-sheet">
+                  <div class="cam-pill">STILL_IMAGE_CAMERA_SECURE</div>
+                  <div class="cam-ring"></div>
+                  <p>Launched securely without unlocking PIN or exposing gallery.</p>
+                  <button class="btn-chip" id="btn-cam-close">Return to Lock Screen</button>
+                </div>
+
+                <!-- EMUI 12 Safe Zone Overlay -->
+                <div class="sz-overlay" id="sz-overlay">
+                  <div class="sz-box sz3"><span>SZ3 · Status &amp; Dewdrop (y 0..140)</span></div>
+                  <div class="sz-box sz4"><span>SZ4 · Native Notifications (≤3.5 cards)</span></div>
+                  <div class="sz-box sz1"><span>SZ1 · High FP Reserve</span></div>
+                  <div class="sz-box sz2"><span>SZ2 · P30 Optical FP</span></div>
+                  <div class="sz-box sz-l"><span>215px</span></div>
+                  <div class="sz-box sz-r"><span>215px</span></div>
+                </div>
+              </div>
+
+              <!-- 2. HOME SCREEN PAGE 1 -->
+              <div class="scr scr-home" id="scr-home0">
+                <img class="hm-bg" id="hm-bg0" alt="Home wallpaper" />
+                <div class="hm-content">
+                  <div class="hm-widgets-2x2">
+                    <div class="glass-widget w-weather">
+                      <div class="w-top">
+                        <div>
+                          <div class="w-eyebrow">HARARE</div>
+                          <div class="w-temp">24°</div>
+                        </div>
+                        <img class="w-mini-ic" data-pkg="com.huawei.android.totemweather" alt="" />
+                      </div>
+                      <div class="w-foot"><strong>Partly Clear</strong><span>H:27° · L:15°</span></div>
+                    </div>
+                    <div class="glass-widget w-cal">
+                      <div class="w-eyebrow accent-red">FRIDAY</div>
+                      <div class="w-temp">4</div>
+                      <div class="w-ev"><i></i><span>Design Review · 10:30</span></div>
+                      <div class="w-foot"><span>2 events today</span></div>
+                    </div>
+                  </div>
+                  <div class="hm-grid" id="hm-grid0"></div>
+                  <div class="hm-dots"><i class="on" data-jump="home0"></i><i data-jump="home1"></i></div>
+                  <div class="hm-dock" id="hm-dock0"></div>
+                </div>
+              </div>
+
+              <!-- 3. HOME SCREEN PAGE 2 (Large EMUI 12 Folder + Music + Battery) -->
+              <div class="scr scr-home" id="scr-home1">
+                <img class="hm-bg" id="hm-bg1" alt="Home wallpaper" />
+                <div class="hm-content">
+                  <div class="glass-widget w-music">
+                    <img class="wm-art" data-pkg="com.android.mediacenter" alt="" />
+                    <div class="wm-info">
+                      <div class="w-eyebrow accent-rose">NOW PLAYING</div>
+                      <div class="wm-title">Glass Refraction</div>
+                      <div class="wm-sub">Ambient Studio · Spatial Audio</div>
+                      <div class="wm-bar"><b style="width:56%"></b></div>
+                    </div>
+                  </div>
+                  <div class="hm-widgets-2x2">
+                    <div class="large-folder-wrap">
+                      <button class="glass-widget large-folder" id="btn-open-folder" title="Tap to expand EMUI 12 Large Folder">
+                        <div class="lf-grid" id="lf-grid"></div>
+                      </button>
+                      <div class="hm-lbl">Utilities</div>
+                    </div>
+                    <div class="glass-widget w-bat">
+                      <div class="w-eyebrow">BATTERY</div>
+                      <div class="bat-ring">
+                        <svg viewBox="0 0 100 100">
+                          <circle cx="50" cy="50" r="39" class="br-track"></circle>
+                          <circle cx="50" cy="50" r="39" class="br-fill" stroke-dasharray="245" stroke-dashoffset="34"></circle>
+                        </svg>
+                        <span>86%</span>
+                      </div>
+                      <div class="w-bat-sub">HUAWEI P30 · OLED</div>
+                    </div>
+                  </div>
+                  <div class="hm-grid hm-grid-2row" id="hm-grid1"></div>
+                  <div class="hm-dots"><i data-jump="home0"></i><i class="on" data-jump="home1"></i></div>
+                  <div class="hm-dock" id="hm-dock1"></div>
+                </div>
+                <!-- Expanded Folder Modal -->
+                <div class="folder-modal" id="folder-modal">
+                  <div class="folder-sheet">
+                    <h3>Utilities</h3>
+                    <div class="folder-open-grid" id="folder-open-grid"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. EMUI 12 CONTROL PANEL -->
+              <div class="scr scr-cp" id="scr-control">
+                <img class="cp-bg" id="cp-bg" alt="" />
+                <div class="cp-scrim"></div>
+                <div class="cp-body">
+                  <div class="cp-head">
+                    <span>Control Panel</span>
+                    <small>EMUI 12 Native</small>
+                  </div>
+                  <div class="cp-row2">
+                    <div class="cp-card cp-conn">
+                      <button class="cp-bub on" data-cp="wifi"><strong>Wi-Fi</strong><small>Studio 5G</small></button>
+                      <button class="cp-bub on" data-cp="bt"><strong>BT</strong><small>FreeBuds</small></button>
+                      <button class="cp-bub" data-cp="air"><strong>Air</strong><small>Off</small></button>
+                      <button class="cp-bub on green" data-cp="4g"><strong>4G</strong><small>Active</small></button>
+                    </div>
+                    <div class="cp-card cp-audio">
+                      <div class="cpa-top">
+                        <img class="cpa-ic" data-pkg="com.android.mediacenter" alt="" />
+                        <div><small>Audio Panel</small><strong id="cpa-track">Glass Wave</strong></div>
+                      </div>
+                      <div class="cpa-sub">com.huawei.mediacontroller</div>
+                      <div class="cpa-ctrls">
+                        <button id="cpa-prev" aria-label="Previous">◀◀</button>
+                        <button id="cpa-play" class="play" aria-label="Play/Pause">▶</button>
+                        <button id="cpa-next" aria-label="Next">▶▶</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="cp-card cp-sliders">
+                    <div class="cp-sl-row">
+                      <span>Brightness</span>
+                      <div class="sl-wrap">
+                        <input type="range" min="25" max="100" value="88" id="sl-bright" />
+                      </div>
+                      <b id="sl-bright-val">88%</b>
+                    </div>
+                    <div class="cp-sl-row">
+                      <span>Volume</span>
+                      <div class="sl-wrap">
+                        <input type="range" min="0" max="100" value="58" id="sl-vol" />
+                      </div>
+                      <b id="sl-vol-val">58%</b>
+                    </div>
+                  </div>
+                  <div class="cp-card cp-switches" id="cp-switches"></div>
+                  <div class="cp-card cp-bat">
+                    <span>Battery · <strong>86%</strong> · 18h 20m left</span>
+                    <em class="cp-bat-pill">22.5W Ready</em>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5. NOTIFICATION SHADE -->
+              <div class="scr scr-cp" id="scr-notifs">
+                <img class="cp-bg" id="nt-bg" alt="" />
+                <div class="cp-scrim"></div>
+                <div class="cp-body">
+                  <div class="cp-head">
+                    <span>Notifications</span>
+                    <button class="nt-clear" id="btn-nt-reset">Restore all</button>
+                  </div>
+                  <div class="nt-stack" id="nt-stack"></div>
+                  <div class="nt-note">Swipe or click × to dismiss · Toggle <em>Privacy Hide Content</em> on the left rail to preview redaction.</div>
+                </div>
+              </div>
+
+              <!-- 6. PHONE T9 DIALER (real 152x167 dial_num_* PNG keys!) -->
+              <div class="scr scr-dial" id="scr-dialer">
+                <div class="dial-display">
+                  <div class="dial-num" id="dial-num">+263 77 402 8910</div>
+                  <div class="dial-sub">Add Number · Huawei P30 SIM 1</div>
+                </div>
+                <div class="dial-sheet">
+                  <div class="dial-grid" id="dial-grid"></div>
+                  <div class="dial-actions">
+                    <span class="dial-spacer"></span>
+                    <button class="dial-call" id="btn-dial-call">CALL</button>
+                    <button class="dial-bksp" id="btn-dial-bksp" title="Backspace">⌫</button>
+                  </div>
+                </div>
+                <div class="dial-tabs">
+                  <span class="on">Phone</span><span>Contacts</span><span>Favorites</span>
+                </div>
+                <div class="incall-modal" id="incall-modal">
+                  <div class="ic-avatar">EV</div>
+                  <div class="ic-name" id="ic-target">+263 77 402 8910</div>
+                  <div class="ic-status">Calling… (com.android.incallui)</div>
+                  <div class="ic-btns">
+                    <button class="ic-end" id="btn-ic-end">End</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Toast pill -->
+              <div class="p30-toast" id="p30-toast"></div>
+            </div>
+          </div>
+          <div class="phone-caption">Interactive 1:3 scale Huawei P30 viewport (<code>360×780 dp</code> → <code>1080×2340 px</code>) · All icons, digits, crests &amp; dialpad keys are live build artifacts.</div>
+        </div>
+
+        <!-- Right engineering inspector -->
+        <aside class="glass-card rail rail-right">
+          <h2 class="rail-heading">Active View Spec</h2>
+          <div id="spec-panel" class="spec-body"></div>
+          <div class="divider"></div>
+          <h2 class="rail-heading">Quick Downloads</h2>
+          <div class="dl-stack">
+            <a class="dl-btn primary" href="./releases/EMUI27_LiquidGlass_Dark.hwt">
+              <span><strong>Dark Liquid Glass</strong><small>11.21 MB · OLED Obsidian</small></span><em>↓ .hwt</em>
+            </a>
+            <a class="dl-btn" href="./releases/EMUI27_LiquidGlass_Light.hwt">
+              <span><strong>Light Liquid Glass</strong><small>9.30 MB · Frosted Crystal</small></span><em>↓ .hwt</em>
+            </a>
+            <a class="dl-btn" href="./releases/EMUI27_LiquidGlass_Adaptive.hwt">
+              <span><strong>Adaptive Dual-Mode</strong><small>11.31 MB · Day + Night</small></span><em>↓ .hwt</em>
+            </a>
+            <a class="dl-btn" href="./releases/EMUI27_Inter_Font.hwt">
+              <span><strong>Inter v4.1 Font</strong><small>2.28 MB · Optional SIL OFL</small></span><em>↓ .hwt</em>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ═══════════════ TAB 2: ICON EXPLORER ═══════════════ -->
+    <section class="view" id="view-icons">
+      <div class="section-head">
+        <div>
+          <h1>Liquid Glass Icon System</h1>
+          <p>2× supersampled (<code>384 → 192 px</code>) continuous superellipse (<code>n = 4.6</code>) PNGs. <strong>110 distinct apps</strong> displayed (<strong>121 packaged PNGs</strong> including regional/activity aliases + 9 mask/folder templates = 130 root files).</p>
+        </div>
+        <div class="icon-filters">
+          <input type="search" id="icon-search" placeholder="Search app or package (e.g. whatsapp)..." />
+          <div class="chip-row" id="icon-cats">
+            <button class="chip active" data-cat="all">All (110)</button>
+            <button class="chip" data-cat="system">Huawei &amp; System (72)</button>
+            <button class="chip" data-cat="priority">Priority Apps (5)</button>
+            <button class="chip" data-cat="google">Google (12)</button>
+            <button class="chip" data-cat="thirdparty">Third-Party (21)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card template-strip">
+        <div class="ts-title">EMUI 12 Fallback &amp; Folder Templates (inside <code>icons</code> module)</div>
+        <div class="ts-items" id="template-strip"></div>
+      </div>
+
+      <div class="icon-grid" id="icon-explorer-grid"></div>
+    </section>
+
+    <!-- ═══════════════ TAB 3: DESIGN SYSTEM ═══════════════ -->
+    <section class="view" id="view-design">
+      <div class="section-head">
+        <div>
+          <h1>Design System &amp; Optical Materials</h1>
+          <p>Exact tokens from <code>design-system/tokens.json</code>, native EMUI 12 blur opacity tiers (<code>50%–80%</code> blur / <code>≥90%</code> fallback), and Inter v4.1 typography served directly from <code>assets/fonts/</code>.</p>
+        </div>
+      </div>
+
+      <div class="ds-grid">
+        <div class="glass-card ds-block">
+          <h3>Dark Liquid Glass Swatches <small>(click to copy)</small></h3>
+          <div class="swatch-grid" id="swatches-dark"></div>
+        </div>
+        <div class="glass-card ds-block">
+          <h3>Light Liquid Glass Swatches <small>(click to copy)</small></h3>
+          <div class="swatch-grid" id="swatches-light"></div>
+        </div>
+      </div>
+
+      <div class="glass-card ds-block blur-showcase">
+        <h3>EMUI 12 Optical Blur &amp; Fallback Tiers</h3>
+        <div class="blur-stage">
+          <div class="blur-tier" style="--a:0.50"><strong>Ultra-Thin</strong><span>50% · #80</span><small>Lock floating pills</small></div>
+          <div class="blur-tier" style="--a:0.55"><strong>Thin Blur</strong><span>55% · #8C</span><small>Folders &amp; dock strip</small></div>
+          <div class="blur-tier" style="--a:0.69"><strong>Regular Blur</strong><span>69% · #B0</span><small>Control Panel &amp; notifs</small></div>
+          <div class="blur-tier" style="--a:0.80"><strong>Thick Blur</strong><span>80% · #CC</span><small>Dialogs &amp; QS edit sheet</small></div>
+          <div class="blur-tier" style="--a:0.95"><strong>Solid Fallback</strong><span>95% · #F2</span><small>Non-blur / power save</small></div>
+        </div>
+      </div>
+
+      <div class="ds-grid">
+        <div class="glass-card ds-block">
+          <h3>Typography Ramp · Inter v4.1 (SIL OFL 1.1)</h3>
+          <div class="type-ramp">
+            <div class="tr-row"><span class="tr-sample" style="font-size:42px;font-weight:700;letter-spacing:-0.03em">09:41</span><code>Lock Clock · 104sp / 312px</code></div>
+            <div class="tr-row"><span class="tr-sample" style="font-size:28px;font-weight:700;letter-spacing:-0.02em">Large Title</span><code>Headers · 32sp / 96px</code></div>
+            <div class="tr-row"><span class="tr-sample" style="font-size:21px;font-weight:600">Title 1 · Section</span><code>Groups · 24sp / 72px</code></div>
+            <div class="tr-row"><span class="tr-sample" style="font-size:16px;font-weight:600">Headline · Notification Card</span><code>Rows · 16sp / 48px</code></div>
+            <div class="tr-row"><span class="tr-sample" style="font-size:14.5px;font-weight:400">Body text with balanced optical readability across OLED.</span><code>Body · 15sp / 45px</code></div>
+            <div class="tr-row"><span class="tr-sample" style="font-size:12px;font-weight:500;letter-spacing:0.03em;text-transform:uppercase">SUBHEAD · 22.5W SUPERCHARGE</span><code>Meta · 11.5sp / 34px</code></div>
+          </div>
+        </div>
+        <div class="glass-card ds-block">
+          <h3>WCAG 2.1 Verified Contrast Ratios</h3>
+          <div class="wcag-list" id="wcag-list"></div>
+        </div>
+      </div>
+
+      <div class="sheets-gallery">
+        <figure class="glass-card sheet-fig">
+          <img src="./sheets/hero_showcase.jpg" alt="Hero multi-device showcase" loading="lazy" />
+          <figcaption><strong>Hero Multi-Device Showcase</strong> — <code>docs/sheets/hero_showcase.jpg</code></figcaption>
+        </figure>
+        <figure class="glass-card sheet-fig">
+          <img src="./sheets/safe_zone_diagram.png" alt="EMUI 12 Safe Zone diagram" loading="lazy" />
+          <figcaption><strong>Huawei P30 Safe-Zone Compliance Diagram</strong> — <code>docs/sheets/safe_zone_diagram.png</code></figcaption>
+        </figure>
+        <figure class="glass-card sheet-fig">
+          <img src="./sheets/design_system_sheet.png" alt="Design System poster" loading="lazy" />
+          <figcaption><strong>Design System Summary Sheet</strong> — <code>docs/sheets/design_system_sheet.png</code></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ═══════════════ TAB 4: COMPATIBILITY & THIRD-PARTY APPS ═══════════════ -->
+    <section class="view" id="view-compat">
+      <div class="section-head">
+        <div>
+          <h1>EMUI 12 Compatibility &amp; Third-Party Strategy</h1>
+          <p>Zero false claims. Every feature is tagged strictly by what stock unrooted <strong>EMUI 12.0</strong> permits on the <strong>Huawei P30 (ELE-L29)</strong>, with legitimate companion downloads below.</p>
+        </div>
+      </div>
+
+      <div class="glass-card table-card">
+        <h3>Stock EMUI 12 Firmware Capability Matrix</h3>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr><th>Component</th><th>Status</th><th>How Implemented / Firmware Reality</th></tr>
+            </thead>
+            <tbody id="compat-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="section-subhead">
+        <h2>Third-Party Companion Downloads (<code>extras/</code>)</h2>
+        <p>Safe, update-preserving official mechanisms — zero modded APKs or root required.</p>
+      </div>
+      <div class="extras-grid">
+        <div class="glass-card extra-card">
+          <span class="tag tag-full">Native .attheme</span>
+          <h3>Telegram Android</h3>
+          <p>80+ signed 32-bit ARGB color keys theming backgrounds, glass headers, bubbles, accents, switches, and Auto-Night sync.</p>
+          <div class="extra-links">
+            <a class="btn-chip" href="./extras/telegram/EMUI27_LiquidGlass_Dark.attheme">↓ Dark .attheme</a>
+            <a class="btn-chip" href="./extras/telegram/EMUI27_LiquidGlass_Light.attheme">↓ Light .attheme</a>
+          </div>
+        </div>
+        <div class="glass-card extra-card">
+          <span class="tag tag-partial">Official Wallpaper</span>
+          <h3>WhatsApp</h3>
+          <p>Custom 1080×2340 subtle Liquid Glass wave chat wallpapers paired with WhatsApp's built-in Dark / Light theme. Keeps E2EE &amp; updates intact.</p>
+          <div class="extra-links">
+            <a class="btn-chip" href="./extras/whatsapp/whatsapp_bg_dark_1080x2340.jpg" download>↓ Dark JPG</a>
+            <a class="btn-chip" href="./extras/whatsapp/whatsapp_bg_light_1080x2340.jpg" download>↓ Light JPG</a>
+          </div>
+        </div>
+        <div class="glass-card extra-card">
+          <span class="tag tag-partial">KWGT Blueprints</span>
+          <h3>Glass Home Widgets</h3>
+          <p>8 transparent Fresnel-rimmed glass widget plates (Clock, Weather, Battery, Music × Dark/Light) + ready-to-use Kustom formulas.</p>
+          <div class="extra-links">
+            <a class="btn-chip" href="./extras/widgets/kwgt_blueprints.json" download>↓ kwgt_blueprints.json</a>
+            <a class="btn-chip" href="./extras/widgets/widget_weather_dark.png" download>↓ Sample Plate PNG</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ TAB 5: .HWT PACKAGE INSPECTOR ═══════════════ -->
+    <section class="view" id="view-packages">
+      <div class="section-head">
+        <div>
+          <h1>Installable <code>.hwt</code> Releases &amp; Archive Inspector</h1>
+          <p>Drop directly into <code>Internal storage/Huawei/Themes/</code> on your Huawei P30, then open <strong>Themes → Me → Themes → Apply</strong>.</p>
+        </div>
+      </div>
+
+      <div class="pkg-cards" id="pkg-cards"></div>
+
+      <div class="ds-grid">
+        <div class="glass-card ds-block">
+          <h3>Nested Module Explorer (<span id="insp-pkg-name">EMUI27_LiquidGlass_Dark.hwt</span>)</h3>
+          <div class="module-pills" id="module-tree"></div>
+        </div>
+        <div class="glass-card ds-block">
+          <div class="xml-head">
+            <h3>Live XML Source Viewer (<code>theme-src/</code>)</h3>
+            <select id="xml-select"></select>
+          </div>
+          <pre class="xml-viewer" id="xml-viewer">Loading XML…</pre>
+        </div>
+      </div>
+
+      <div class="glass-card ds-block">
+        <h3>Automated Validation Summary (<code>tests/validate_hwt.py</code>)</h3>
+        <div class="qa-summary-grid" id="qa-summary"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

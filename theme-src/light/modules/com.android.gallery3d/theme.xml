@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.android.gallery3d (light) -->
+<resources>
+    <color name="gallery_background">#FFF1F4F9</color>
+    <color name="gallery_toolbar_bg">#B8F7FAFF</color>
+    <color name="gallery_text_primary">#FF0D1420</color>
+    <color name="emui_accent">#FF007AFF</color>
+</resources>

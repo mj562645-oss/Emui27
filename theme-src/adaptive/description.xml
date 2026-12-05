@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HwTheme>
+    <title>EMUI 27 Liquid Glass Adaptive</title>
+    <title-cn>液态玻璃27自适应版</title-cn>
+    <author>EMUI 27 Studio</author>
+    <designer>EMUI 27 Studio</designer>
+    <screen>FHD</screen>
+    <version>12.0.0</version>
+    <font>Default</font>
+    <font-cn>默认</font-cn>
+    <wallpaper-dark>true</wallpaper-dark>
+    <briefinfo>Dual-mode Light/Dark Adaptive Liquid Glass theme for Huawei P30 (EMUI 12.0). Pairs home_wallpaper &amp; home_dark_wallpaper, light/dark EMUI 12 small &amp; large folders, and drawable-xxhdpi + drawable-night-xxhdpi resources that respond to EMUI system Dark Mode.</briefinfo>
+</HwTheme>

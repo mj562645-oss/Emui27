@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — framework-res-hwext night overlay -->
+<resources>
+    <color name="emui_accent">#FF3B99FF</color>
+    <color name="emui_color_bg">#FF05070B</color>
+    <color name="emui_color_fg">#FFF5F8FF</color>
+    <color name="emui_card_bg">#FF131926</color>
+    <color name="emui_dialog_bg">#FF121825</color>
+    <color name="emui_dialog_bg_blur">#B3121A2A</color>
+    <color name="emui_color_text_primary">#FFF5F8FF</color>
+    <color name="emui_color_text_secondary">#B3C8D4E8</color>
+</resources>

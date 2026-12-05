@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.android.systemui Control Panel & Notifications (light) -->
+<resources>
+    <color name="qs_customize_background_color1">#B5F4F8FE</color>
+    <color name="volume_background_color">#B8F7FAFF</color>
+    <color name="volume_background_lower_color">#F5F4F7FC</color>
+    <color name="volume_progress_back_color">#190D1B2E</color>
+    <color name="volume_image_color">#FF007AFF</color>
+    <color name="qs_tile_background_on">#EB007AFF</color>
+    <color name="qs_tile_background_off">#1F0D1B2E</color>
+    <color name="qs_tile_icon_on">#FFFFFFFF</color>
+    <color name="qs_tile_icon_off">#E60D1420</color>
+    <color name="qs_tile_tint_active">#FF007AFF</color>
+    <color name="qs_tile_tint_inactive">#992C394D</color>
+    <color name="qs_tile_tint_unavailable">#7A526278</color>
+    <color name="qs_tile_label">#FF0D1420</color>
+    <color name="qs_tile_sub_label">#B32C394D</color>
+    <color name="control_panel_card_bg">#D9F9FBFF</color>
+    <color name="brightness_slider_progress">#FF007AFF</color>
+    <color name="brightness_slider_bg">#190D1B2E</color>
+    <color name="notification_shade_background_color">#B5F4F8FE</color>
+    <color name="notification_card_background_color">#C9F8FBFF</color>
+    <color name="notification_material_background_color">#FAFFFFFF</color>
+    <color name="notification_title_text_color">#FF0D1420</color>
+    <color name="notification_text_color">#B32C394D</color>
+    <color name="notification_sub_text_color">#7A526278</color>
+    <color name="notification_divider_color">#170F1C2E</color>
+    <color name="emui_accent">#FF007AFF</color>
+    <color name="emui_color_bg">#FFF1F4F9</color>
+    <color name="emui_color_fg">#FF0D1420</color>
+</resources>

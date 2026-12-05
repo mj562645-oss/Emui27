@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.android.deskclock (dark) -->
+<resources>
+    <color name="clock_bg_color">#FF05070B</color>
+    <color name="clock_card_bg">#FF131926</color>
+    <color name="clock_accent_color">#FFFF9F2E</color>
+    <color name="emui_accent">#FF3B99FF</color>
+</resources>

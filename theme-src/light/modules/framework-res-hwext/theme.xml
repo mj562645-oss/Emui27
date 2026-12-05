@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — framework-res-hwext (light Liquid Glass) -->
+<resources>
+    <color name="emui_accent">#FF007AFF</color>
+    <color name="emui_color_primary">#FF007AFF</color>
+    <color name="emui_primary">#FF0D1420</color>
+    <color name="emui_color_bg">#FFF1F4F9</color>
+    <color name="emui_color_subbg">#FFFFFFFF</color>
+    <color name="emui_color_fg">#FF0D1420</color>
+    <color name="emui_color_fg_inverse">#FFFFFFFF</color>
+    <color name="emui_color_text_primary">#FF0D1420</color>
+    <color name="emui_color_text_secondary">#B32C394D</color>
+    <color name="emui_color_text_tertiary">#7A526278</color>
+    <color name="emui_primary_text_dark">#FF0D1420</color>
+    <color name="emui_secondary_text_dark">#B32C394D</color>
+    <color name="emui_card_bg">#FFFFFFFF</color>
+    <color name="emui_list_card_bg">#FFFFFFFF</color>
+    <color name="emui_list_separator_color">#170F1C2E</color>
+    <color name="emui_dialog_bg">#FFFFFFFF</color>
+    <color name="emui_dialog_bg_blur">#B8F7FAFF</color>
+    <color name="emui_color_connected">#FF24B453</color>
+    <color name="emui_color_warning">#FFE59400</color>
+    <color name="emui_color_alert">#FFE8353F</color>
+    <color name="emui_text_highlight">#24007AFF</color>
+    <color name="emui_control_normal">#4D1B2B44</color>
+    <color name="emui_control_focused">#FF007AFF</color>
+    <color name="emui_switch_bg_off">#240F1E36</color>
+    <color name="emui_switch_bg_on">#FF007AFF</color>
+    <color name="emui_toolbar_bg">#D9F9FBFF</color>
+    <color name="emui_toolbar_bg_blur">#B8F7FAFF</color>
+    <color name="emui_appbar_bg">#FFF1F4F9</color>
+    <color name="emui_appbar_bg_blur">#B8F7FAFF</color>
+    <color name="emui_icon_primary">#E60D1420</color>
+    <color name="emui_icon_secondary">#992C394D</color>
+    <color name="emui_icon_tertiary">#7A526278</color>
+    <color name="emui_button_default">#24007AFF</color>
+    <color name="emui_functional_blue">#FF007AFF</color>
+    <color name="emui_functional_green">#FF24B453</color>
+    <color name="emui_functional_red">#FFE8353F</color>
+    <color name="main_background_color">#FFF1F4F9</color>
+    <color name="accent_emui">#FF007AFF</color>
+</resources>

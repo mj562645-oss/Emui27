@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.huawei.calculator (dark) -->
+<resources>
+    <color name="calc_bg_color">#FF05070B</color>
+    <color name="calc_display_text">#FFF5F8FF</color>
+    <color name="calc_btn_num_bg">#FF131926</color>
+    <color name="calc_btn_op_bg">#FFFF9F2E</color>
+    <color name="emui_accent">#FF3B99FF</color>
+</resources>

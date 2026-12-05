@@ -1,0 +1,1165 @@
+{
+  "passed": 227,
+  "failed": 0,
+  "warnings": 0,
+  "themes": [
+    {
+      "file": "EMUI27_LiquidGlass_Dark.hwt",
+      "sizeMB": 11.21,
+      "ninepatches": 133,
+      "xmls": 34,
+      "icons": 130
+    },
+    {
+      "file": "EMUI27_LiquidGlass_Light.hwt",
+      "sizeMB": 9.3,
+      "ninepatches": 133,
+      "xmls": 34,
+      "icons": 130
+    },
+    {
+      "file": "EMUI27_LiquidGlass_Adaptive.hwt",
+      "sizeMB": 11.31,
+      "ninepatches": 237,
+      "xmls": 51,
+      "icons": 130
+    }
+  ],
+  "checks": [
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: exists",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: size < 50 MB",
+      "detail": "11.21 MB"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: outer ZIP integrity",
+      "detail": "bad entry=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: pure ASCII outer paths",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: zero OS junk files",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: description.xml at root",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: root tag <HwTheme>",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: version == 12.0.0",
+      "detail": "12.0.0"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: screen == FHD",
+      "detail": "FHD"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: store-safe title (no OS/Win)",
+      "detail": "EMUI 27 Liquid Glass Dark"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: preview count 11..15",
+      "detail": "12 JPEGs"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: preview/cover.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: preview/preview_unlock_1.jpg (charging) present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: deprecated preview_mms_*.jpg omitted",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: home_wallpaper_0.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: unlock_wallpaper_0.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: wallpaper/home_dark_wallpaper_0.jpg is 2160x2160",
+      "detail": "(2160, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: wallpaper/home_wallpaper_0.jpg is 2160x2160",
+      "detail": "(2160, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: wallpaper/home_wallpaper_1.jpg is 2160x2160",
+      "detail": "(2160, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: wallpaper/unlock_wallpaper_0.jpg is 1080x2160",
+      "detail": "(1080, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: wallpaper/unlock_wallpaper_1.jpg is 1080x2160",
+      "detail": "(1080, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: all wallpapers < 1 MB",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: unlock/theme.xml present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: unlock/lockscreen/manifest.xml present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: unlock/theme.xml supportChargingAnim=true",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: chargeAnimTime <= 9s",
+      "detail": "7s"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: uses secure camera IntentCommand",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: uses #torch_on screen-torch fallback",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: lockscreen Buttons clear of SZ1/SZ2/SZ3",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: FP halo center is transparent (alpha=0)",
+      "detail": "alpha=0"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: all 19 nested module ZIPs present",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.calendar: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.contacts: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.deskclock: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.gallery3d: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.incallui: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.mediacenter: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.mms: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.phone: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.server.telecom: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.settings: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.android.systemui: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.huawei.android.launcher: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.huawei.calculator: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.huawei.hidisk: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.huawei.mediacontroller: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/com.huawei.phone.recorder: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/framework-res: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/framework-res-hwext: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/icons: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/icons: passes zip-bomb guard (<=300)",
+      "detail": "135 files"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/icons: icon_mask is 192x192",
+      "detail": "(192, 192)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/icons: icon_mask center opaque (255)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/icons: icon_mask corner transparent (0)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/icons: large folder stack bg opaque (255)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/icons: dynamic clock present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt/icons: dynamic calendar present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: all 34 XMLs valid UTF-8",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: all 133 compiled .9.png npTc chunks valid",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: zero deprecated EMUI 11 files",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: incallui includes Huawei typo answer_nornal_color + answer_normal_color",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: com.huawei.mediacontroller theme.xml populated",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: qs_customize_background_color1 alpha in 50%..85%",
+      "detail": "67.8% (#AD0E1523)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: volume_background_color alpha in 50%..85%",
+      "detail": "70.2% (#B3121A2A)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Dark.hwt: volume_background_lower_color fallback >= 90%",
+      "detail": "94.9%"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: exists",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: size < 50 MB",
+      "detail": "9.30 MB"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: outer ZIP integrity",
+      "detail": "bad entry=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: pure ASCII outer paths",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: zero OS junk files",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: description.xml at root",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: root tag <HwTheme>",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: version == 12.0.0",
+      "detail": "12.0.0"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: screen == FHD",
+      "detail": "FHD"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: store-safe title (no OS/Win)",
+      "detail": "EMUI 27 Liquid Glass Light"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: preview count 11..15",
+      "detail": "12 JPEGs"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: preview/cover.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: preview/preview_unlock_1.jpg (charging) present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: deprecated preview_mms_*.jpg omitted",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: home_wallpaper_0.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: unlock_wallpaper_0.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: wallpaper/home_wallpaper_0.jpg is 2160x2160",
+      "detail": "(2160, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: wallpaper/home_wallpaper_1.jpg is 2160x2160",
+      "detail": "(2160, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: wallpaper/unlock_wallpaper_0.jpg is 1080x2160",
+      "detail": "(1080, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: wallpaper/unlock_wallpaper_1.jpg is 1080x2160",
+      "detail": "(1080, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: all wallpapers < 1 MB",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: unlock/theme.xml present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: unlock/lockscreen/manifest.xml present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: unlock/theme.xml supportChargingAnim=true",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: chargeAnimTime <= 9s",
+      "detail": "7s"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: uses secure camera IntentCommand",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: uses #torch_on screen-torch fallback",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: lockscreen Buttons clear of SZ1/SZ2/SZ3",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: FP halo center is transparent (alpha=0)",
+      "detail": "alpha=0"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: all 19 nested module ZIPs present",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.calendar: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.contacts: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.deskclock: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.gallery3d: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.incallui: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.mediacenter: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.mms: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.phone: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.server.telecom: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.settings: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.android.systemui: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.huawei.android.launcher: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.huawei.calculator: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.huawei.hidisk: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.huawei.mediacontroller: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/com.huawei.phone.recorder: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/framework-res: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/framework-res-hwext: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/icons: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/icons: passes zip-bomb guard (<=300)",
+      "detail": "135 files"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/icons: icon_mask is 192x192",
+      "detail": "(192, 192)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/icons: icon_mask center opaque (255)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/icons: icon_mask corner transparent (0)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/icons: large folder stack bg opaque (255)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/icons: dynamic clock present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt/icons: dynamic calendar present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: all 34 XMLs valid UTF-8",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: all 133 compiled .9.png npTc chunks valid",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: zero deprecated EMUI 11 files",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: incallui includes Huawei typo answer_nornal_color + answer_normal_color",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: com.huawei.mediacontroller theme.xml populated",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: qs_customize_background_color1 alpha in 50%..85%",
+      "detail": "71.0% (#B5F4F8FE)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: volume_background_color alpha in 50%..85%",
+      "detail": "72.2% (#B8F7FAFF)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Light.hwt: volume_background_lower_color fallback >= 90%",
+      "detail": "96.1%"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: exists",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: size < 50 MB",
+      "detail": "11.31 MB"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: outer ZIP integrity",
+      "detail": "bad entry=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: pure ASCII outer paths",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: zero OS junk files",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: description.xml at root",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: root tag <HwTheme>",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: version == 12.0.0",
+      "detail": "12.0.0"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: screen == FHD",
+      "detail": "FHD"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: store-safe title (no OS/Win)",
+      "detail": "EMUI 27 Liquid Glass Adaptive"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: <wallpaper-dark>true</wallpaper-dark>",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: preview count 11..15",
+      "detail": "12 JPEGs"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: preview/cover.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: preview/preview_unlock_1.jpg (charging) present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: deprecated preview_mms_*.jpg omitted",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: home_wallpaper_0.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: unlock_wallpaper_0.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: home_dark_wallpaper_0.jpg present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: wallpaper/home_dark_wallpaper_0.jpg is 2160x2160",
+      "detail": "(2160, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: wallpaper/home_dark_wallpaper_1.jpg is 2160x2160",
+      "detail": "(2160, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: wallpaper/home_wallpaper_0.jpg is 2160x2160",
+      "detail": "(2160, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: wallpaper/home_wallpaper_1.jpg is 2160x2160",
+      "detail": "(2160, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: wallpaper/unlock_wallpaper_0.jpg is 1080x2160",
+      "detail": "(1080, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: wallpaper/unlock_wallpaper_1.jpg is 1080x2160",
+      "detail": "(1080, 2160)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: all wallpapers < 1 MB",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: unlock/theme.xml present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: unlock/lockscreen/manifest.xml present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: unlock/theme.xml supportChargingAnim=true",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: chargeAnimTime <= 9s",
+      "detail": "7s"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: uses secure camera IntentCommand",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: uses #torch_on screen-torch fallback",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: lockscreen Buttons clear of SZ1/SZ2/SZ3",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: FP halo center is transparent (alpha=0)",
+      "detail": "alpha=0"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: all 19 nested module ZIPs present",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.calendar: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.contacts: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.deskclock: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.gallery3d: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.incallui: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.mediacenter: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.mms: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.phone: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.server.telecom: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.settings: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.android.systemui: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.huawei.android.launcher: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.huawei.calculator: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.huawei.hidisk: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.huawei.mediacontroller: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/com.huawei.phone.recorder: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/framework-res: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/framework-res-hwext: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/icons: nested ZIP integrity",
+      "detail": "bad=None"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/icons: passes zip-bomb guard (<=300)",
+      "detail": "135 files"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/icons: icon_mask is 192x192",
+      "detail": "(192, 192)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/icons: icon_mask center opaque (255)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/icons: icon_mask corner transparent (0)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/icons: large folder stack bg opaque (255)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/icons: dynamic clock present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt/icons: dynamic calendar present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: all 51 XMLs valid UTF-8",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: all 237 compiled .9.png npTc chunks valid",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: zero deprecated EMUI 11 files",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: incallui includes Huawei typo answer_nornal_color + answer_normal_color",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: com.huawei.mediacontroller theme.xml populated",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: qs_customize_background_color1 alpha in 50%..85%",
+      "detail": "71.0% (#B5F4F8FE)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: volume_background_color alpha in 50%..85%",
+      "detail": "72.2% (#B8F7FAFF)"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: volume_background_lower_color fallback >= 90%",
+      "detail": "96.1%"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_LiquidGlass_Adaptive.hwt: contains drawable-night-xxhdpi dual-mode resources",
+      "detail": "159 files"
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_Inter_Font.hwt: exists",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_Inter_Font.hwt: ZIP integrity",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_Inter_Font.hwt: description.xml present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_Inter_Font.hwt: Roboto-Regular.ttf present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_Inter_Font.hwt: Roboto-Bold.ttf present",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_Inter_Font.hwt: SIL OFL 1.1 LICENSE.txt included",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_Inter_Font.hwt: omits DroidSansChinese.ttf (preserves CJK fallback)",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "EMUI27_Inter_Font.hwt: valid TTF header",
+      "detail": "b'\\x00\\x01\\x00\\x00'"
+    },
+    {
+      "status": "PASS",
+      "check": "telegram/EMUI27_LiquidGlass_Dark.attheme: exists",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "telegram/EMUI27_LiquidGlass_Dark.attheme: >= 70 color keys",
+      "detail": "124 keys"
+    },
+    {
+      "status": "PASS",
+      "check": "telegram/EMUI27_LiquidGlass_Dark.attheme: valid signed 32-bit ARGB integers",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "telegram/EMUI27_LiquidGlass_Light.attheme: exists",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "telegram/EMUI27_LiquidGlass_Light.attheme: >= 70 color keys",
+      "detail": "124 keys"
+    },
+    {
+      "status": "PASS",
+      "check": "telegram/EMUI27_LiquidGlass_Light.attheme: valid signed 32-bit ARGB integers",
+      "detail": "[]"
+    },
+    {
+      "status": "PASS",
+      "check": "whatsapp/whatsapp_bg_dark_1080x2340.jpg: exists",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "whatsapp/whatsapp_bg_dark_1080x2340.jpg: 1080x2340",
+      "detail": "(1080, 2340)"
+    },
+    {
+      "status": "PASS",
+      "check": "whatsapp/whatsapp_bg_light_1080x2340.jpg: exists",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "whatsapp/whatsapp_bg_light_1080x2340.jpg: 1080x2340",
+      "detail": "(1080, 2340)"
+    },
+    {
+      "status": "PASS",
+      "check": "widgets/kwgt_blueprints.json: exists",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "check": "widgets: 8 dark/light glass widget plates",
+      "detail": "8 PNGs"
+    },
+    {
+      "status": "PASS",
+      "check": "WCAG Dark primary ink / OLED canvas >= 7.0:1",
+      "detail": "18.96:1"
+    },
+    {
+      "status": "PASS",
+      "check": "WCAG Dark primary ink / glass card >= 7.0:1",
+      "detail": "16.05:1"
+    },
+    {
+      "status": "PASS",
+      "check": "WCAG Dark secondary ink / glass card >= 4.5:1",
+      "detail": "9.88:1"
+    },
+    {
+      "status": "PASS",
+      "check": "WCAG Light primary ink / mist canvas >= 7.0:1",
+      "detail": "16.74:1"
+    },
+    {
+      "status": "PASS",
+      "check": "WCAG Light primary ink / crystal card >= 7.0:1",
+      "detail": "18.45:1"
+    },
+    {
+      "status": "PASS",
+      "check": "WCAG Light secondary ink / crystal card >= 4.5:1",
+      "detail": "8.17:1"
+    },
+    {
+      "status": "PASS",
+      "check": "theme-src: XML descriptor tree exported",
+      "detail": "55 XML files"
+    },
+    {
+      "status": "PASS",
+      "check": "theme-src: uncompiled 1px-border .9.png sources exported",
+      "detail": "70 files"
+    },
+    {
+      "status": "PASS",
+      "check": "tokens.json: structured tokens present",
+      "detail": ""
+    }
+  ]
+}

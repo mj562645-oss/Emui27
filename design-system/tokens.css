@@ -1,0 +1,69 @@
+/* EMUI OS 27 — Liquid Glass Edition Design Tokens */
+
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+  --radius-xs: 8px;
+  --radius-sm: 14px;
+  --radius-md: 20px;
+  --radius-lg: 26px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+
+  --blur-thin: blur(18px) saturate(1.65);
+  --blur-regular: blur(26px) saturate(1.8);
+  --blur-thick: blur(36px) saturate(1.9);
+
+  --ease-glass: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #05070b;
+  --bg-elevated: #0e131d;
+  --surface-card: #131926;
+  --glass-thin: rgba(18, 25, 38, 0.54);
+  --glass-regular: rgba(20, 28, 43, 0.69);
+  --glass-thick: rgba(24, 34, 52, 0.82);
+  --glass-pill: rgba(255, 255, 255, 0.14);
+  --rim-top: rgba(255, 255, 255, 0.42);
+  --rim-edge: rgba(255, 255, 255, 0.17);
+  --rim-inner-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38), inset 0 -1px 0 rgba(128, 216, 255, 0.12);
+  --glass-shadow: 0 14px 36px rgba(0, 0, 0, 0.55), 0 2px 8px rgba(0, 0, 0, 0.35);
+  --divider: rgba(230, 238, 255, 0.10);
+  --text-primary: #f5f8ff;
+  --text-secondary: rgba(200, 212, 232, 0.72);
+  --text-tertiary: rgba(152, 168, 194, 0.52);
+  --accent: #3b99ff;
+  --accent-soft: rgba(59, 153, 255, 0.22);
+  --accent-cyan: #64d2ff;
+  --success: #34d068;
+  --warning: #ffb340;
+  --danger: #ff4d57;
+  --bubble-sent: #247ef2;
+  --bubble-recv: #1b2333;
+}
+
+[data-theme="light"] {
+  --bg-canvas: #eef2f7;
+  --bg-elevated: #ffffff;
+  --surface-card: rgba(255, 255, 255, 0.88);
+  --glass-thin: rgba(247, 250, 255, 0.56);
+  --glass-regular: rgba(246, 249, 254, 0.72);
+  --glass-thick: rgba(249, 251, 255, 0.86);
+  --glass-pill: rgba(255, 255, 255, 0.58);
+  --rim-top: rgba(255, 255, 255, 0.95);
+  --rim-edge: rgba(255, 255, 255, 0.75);
+  --rim-inner-shadow: inset 0 1.2px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 0 rgba(13, 27, 42, 0.08);
+  --glass-shadow: 0 12px 32px rgba(15, 30, 58, 0.11), 0 2px 8px rgba(15, 30, 58, 0.06);
+  --divider: rgba(15, 28, 46, 0.09);
+  --text-primary: #0d1420;
+  --text-secondary: rgba(44, 57, 77, 0.72);
+  --text-tertiary: rgba(82, 98, 120, 0.56);
+  --accent: #007aff;
+  --accent-soft: rgba(0, 122, 255, 0.14);
+  --accent-cyan: #0088d1;
+  --success: #24b453;
+  --warning: #e59400;
+  --danger: #e8353f;
+  --bubble-sent: #0a7bff;
+  --bubble-recv: #e6ecf5;
+}

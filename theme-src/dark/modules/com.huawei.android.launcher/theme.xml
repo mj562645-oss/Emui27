@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.huawei.android.launcher (dark) -->
+<resources>
+    <color name="workspace_icon_text_color">#F5FFFFFF</color>
+    <color name="workspace_icon_text_shadow_color">#99000000</color>
+    <color name="folder_title_text_color">#FFF5F8FF</color>
+    <color name="calendar_icon_date_color">#FFF5F8FF</color>
+    <color name="calendar_icon_week_color">#FFFFFFFF</color>
+    <color name="unread_badge_bg_color">#FFFF4D57</color>
+    <color name="unread_badge_text_color">#FFFFFFFF</color>
+    <color name="dock_bg_color">#7A121926</color>
+    <color name="folder_open_bg_color">#B3121A2A</color>
+    <color name="emui_accent">#FF3B99FF</color>
+</resources>

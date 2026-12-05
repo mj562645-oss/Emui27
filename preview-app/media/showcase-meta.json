@@ -1,0 +1,753 @@
+{
+  "lockscreen": {
+    "dark": {
+      "mode": "dark",
+      "bgBytes": 319681,
+      "crestTopY": 779,
+      "lockIconY": 433,
+      "dateY": 509,
+      "clockCenterY": 695,
+      "depthRect": [
+        236,
+        763,
+        529,
+        117
+      ],
+      "digitWidths": {
+        "0": 222,
+        "1": 154,
+        "2": 209,
+        "3": 213,
+        "4": 221,
+        "5": 207,
+        "6": 214,
+        "7": 195,
+        "8": 214,
+        "9": 214,
+        ":": 113
+      },
+      "flashlightButtonRect": [
+        67,
+        2015,
+        138,
+        138
+      ],
+      "cameraButtonRect": [
+        875,
+        2015,
+        138,
+        138
+      ],
+      "fingerprintHaloCenter": [
+        540,
+        2106
+      ]
+    },
+    "light": {
+      "mode": "light",
+      "bgBytes": 348185,
+      "crestTopY": 650,
+      "lockIconY": 326,
+      "dateY": 402,
+      "clockCenterY": 588,
+      "depthRect": [
+        177,
+        634,
+        664,
+        139
+      ],
+      "digitWidths": {
+        "0": 222,
+        "1": 154,
+        "2": 209,
+        "3": 213,
+        "4": 221,
+        "5": 207,
+        "6": 214,
+        "7": 195,
+        "8": 214,
+        "9": 214,
+        ":": 113
+      },
+      "flashlightButtonRect": [
+        67,
+        2015,
+        138,
+        138
+      ],
+      "cameraButtonRect": [
+        875,
+        2015,
+        138,
+        138
+      ],
+      "fingerprintHaloCenter": [
+        540,
+        2106
+      ]
+    }
+  },
+  "icons": [
+    {
+      "file": "com.android.contacts.activities.DialtactsActivity.png",
+      "package": "com.android.contacts.activities.DialtactsActivity",
+      "label": "Phone",
+      "category": "system"
+    },
+    {
+      "file": "com.android.contacts.activities.PeopleActivity.png",
+      "package": "com.android.contacts.activities.PeopleActivity",
+      "label": "Contacts",
+      "category": "system"
+    },
+    {
+      "file": "com.android.phone.png",
+      "package": "com.android.phone",
+      "label": "Dialer",
+      "category": "system"
+    },
+    {
+      "file": "com.android.mms.png",
+      "package": "com.android.mms",
+      "label": "Messages",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.camera.png",
+      "package": "com.huawei.camera",
+      "label": "Camera",
+      "category": "system"
+    },
+    {
+      "file": "com.android.gallery3d.png",
+      "package": "com.android.gallery3d",
+      "label": "Gallery",
+      "category": "system"
+    },
+    {
+      "file": "com.android.settings.png",
+      "package": "com.android.settings",
+      "label": "Settings",
+      "category": "system"
+    },
+    {
+      "file": "com.android.calendar.png",
+      "package": "com.android.calendar",
+      "label": "Calendar",
+      "category": "system"
+    },
+    {
+      "file": "com.android.deskclock.png",
+      "package": "com.android.deskclock",
+      "label": "Clock",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.calculator.png",
+      "package": "com.huawei.calculator",
+      "label": "Calculator",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.hidisk.png",
+      "package": "com.huawei.hidisk",
+      "label": "Files",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.filemanager.png",
+      "package": "com.huawei.filemanager",
+      "label": "File Manager",
+      "category": "system"
+    },
+    {
+      "file": "com.android.mediacenter.png",
+      "package": "com.android.mediacenter",
+      "label": "Music",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.himovie.overseas.png",
+      "package": "com.huawei.himovie.overseas",
+      "label": "Video",
+      "category": "system"
+    },
+    {
+      "file": "com.android.browser.png",
+      "package": "com.android.browser",
+      "label": "Browser",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.browser.png",
+      "package": "com.huawei.browser",
+      "label": "Huawei Browser",
+      "category": "system"
+    },
+    {
+      "file": "com.android.email.png",
+      "package": "com.android.email",
+      "label": "Email",
+      "category": "system"
+    },
+    {
+      "file": "com.example.android.notepad.png",
+      "package": "com.example.android.notepad",
+      "label": "Notepad",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.android.totemweather.png",
+      "package": "com.huawei.android.totemweather",
+      "label": "Weather",
+      "category": "system"
+    },
+    {
+      "file": "com.android.soundrecorder.png",
+      "package": "com.android.soundrecorder",
+      "label": "Recorder",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.compass.png",
+      "package": "com.huawei.compass",
+      "label": "Compass",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.mirror.png",
+      "package": "com.huawei.mirror",
+      "label": "Mirror",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.android.thememanager.png",
+      "package": "com.huawei.android.thememanager",
+      "label": "Themes",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.appmarket.png",
+      "package": "com.huawei.appmarket",
+      "label": "AppGallery",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.systemmanager.png",
+      "package": "com.huawei.systemmanager",
+      "label": "Optimizer",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.health.png",
+      "package": "com.huawei.health",
+      "label": "Health",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.wallet.png",
+      "package": "com.huawei.wallet",
+      "label": "Wallet",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.hicloud.png",
+      "package": "com.huawei.hicloud",
+      "label": "Cloud",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.android.ds.png",
+      "package": "com.huawei.android.ds",
+      "label": "Cloud Drive",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.gameassistant.png",
+      "package": "com.huawei.gameassistant",
+      "label": "Game Suite",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.gamebox.png",
+      "package": "com.huawei.gamebox",
+      "label": "GameCenter",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.hwread.dz.png",
+      "package": "com.huawei.hwread.dz",
+      "label": "Books",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.reader.png",
+      "package": "com.huawei.reader",
+      "label": "Huawei Books",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.smarthome.png",
+      "package": "com.huawei.smarthome",
+      "label": "AI Life",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.myhuawei.png",
+      "package": "com.huawei.myhuawei",
+      "label": "My HUAWEI",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.tips.png",
+      "package": "com.huawei.tips",
+      "label": "Tips",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.membercenter.png",
+      "package": "com.huawei.membercenter",
+      "label": "Member Center",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.android.remotecontroller.png",
+      "package": "com.huawei.android.remotecontroller",
+      "label": "Smart Remote",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.KoBackup.png",
+      "package": "com.huawei.KoBackup",
+      "label": "Backup",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.hwid.png",
+      "package": "com.huawei.hwid",
+      "label": "HUAWEI ID",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.scanner.png",
+      "package": "com.huawei.scanner",
+      "label": "AI Lens",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.search.png",
+      "package": "com.huawei.search",
+      "label": "Petal Search",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.maps.app.png",
+      "package": "com.huawei.maps.app",
+      "label": "Petal Maps",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.screenrecorder.png",
+      "package": "com.huawei.screenrecorder",
+      "label": "Screen Recorder",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.android.findmyphone.png",
+      "package": "com.huawei.android.findmyphone",
+      "label": "Find Device",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.android.FMRadio.png",
+      "package": "com.huawei.android.FMRadio",
+      "label": "FM Radio",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.parentcontrol.png",
+      "package": "com.huawei.parentcontrol",
+      "label": "Digital Balance",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.vassistant.png",
+      "package": "com.huawei.vassistant",
+      "label": "Celia",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.meetime.png",
+      "package": "com.huawei.meetime",
+      "label": "MeeTime",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.hitouch.png",
+      "package": "com.huawei.hitouch",
+      "label": "HiTouch",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.clone.png",
+      "package": "com.huawei.clone",
+      "label": "Phone Clone",
+      "category": "system"
+    },
+    {
+      "file": "com.android.stk.png",
+      "package": "com.android.stk",
+      "label": "SIM Toolkit",
+      "category": "system"
+    },
+    {
+      "file": "com.android.documentsui.png",
+      "package": "com.android.documentsui",
+      "label": "Downloads",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.fastapp.png",
+      "package": "com.huawei.fastapp",
+      "label": "Quick Apps",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.vmall.png",
+      "package": "com.huawei.vmall",
+      "label": "HUAWEI Store",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.skytone.png",
+      "package": "com.huawei.skytone",
+      "label": "SkyTone",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.stylus.mpenzone.png",
+      "package": "com.huawei.stylus.mpenzone",
+      "label": "M-Pen Zone",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.thermometer.png",
+      "package": "com.huawei.thermometer",
+      "label": "Thermometer",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.privatespace.png",
+      "package": "com.huawei.privatespace",
+      "label": "PrivateSpace",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.fans.png",
+      "package": "com.huawei.fans",
+      "label": "Community",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.livewallpaper.png",
+      "package": "com.huawei.livewallpaper",
+      "label": "Wallpapers",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.motionservice.png",
+      "package": "com.huawei.motionservice",
+      "label": "Shortcuts",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.securitymgr.png",
+      "package": "com.huawei.securitymgr",
+      "label": "Password Vault",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.works.png",
+      "package": "com.huawei.works",
+      "label": "WeLink",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.translator.png",
+      "package": "com.huawei.translator",
+      "label": "Translator",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.printservice.png",
+      "package": "com.huawei.printservice",
+      "label": "Huawei Print",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.pcassistant.png",
+      "package": "com.huawei.pcassistant",
+      "label": "Huawei Share",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.hifolder.png",
+      "package": "com.huawei.hifolder",
+      "label": "AppAdvisor",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.ohos.famanager.png",
+      "package": "com.huawei.ohos.famanager",
+      "label": "Service Center",
+      "category": "system"
+    },
+    {
+      "file": "com.huawei.educenter.png",
+      "package": "com.huawei.educenter",
+      "label": "EduCenter",
+      "category": "system_emui12"
+    },
+    {
+      "file": "com.huawei.ar.measure.png",
+      "package": "com.huawei.ar.measure",
+      "label": "AR Measure",
+      "category": "system_emui12"
+    },
+    {
+      "file": "com.huawei.welinknow.png",
+      "package": "com.huawei.welinknow",
+      "label": "Link Now",
+      "category": "system_emui12"
+    },
+    {
+      "file": "com.whatsapp.png",
+      "package": "com.whatsapp",
+      "label": "WhatsApp",
+      "category": "priority"
+    },
+    {
+      "file": "org.telegram.messenger.png",
+      "package": "org.telegram.messenger",
+      "label": "Telegram",
+      "category": "priority"
+    },
+    {
+      "file": "com.spotify.music.png",
+      "package": "com.spotify.music",
+      "label": "Spotify",
+      "category": "priority"
+    },
+    {
+      "file": "com.android.chrome.png",
+      "package": "com.android.chrome",
+      "label": "Chrome",
+      "category": "priority"
+    },
+    {
+      "file": "com.google.android.youtube.png",
+      "package": "com.google.android.youtube",
+      "label": "YouTube",
+      "category": "priority"
+    },
+    {
+      "file": "com.google.android.gm.png",
+      "package": "com.google.android.gm",
+      "label": "Gmail",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.apps.maps.png",
+      "package": "com.google.android.apps.maps",
+      "label": "Google Maps",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.apps.photos.png",
+      "package": "com.google.android.apps.photos",
+      "label": "Google Photos",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.apps.docs.png",
+      "package": "com.google.android.apps.docs",
+      "label": "Google Drive",
+      "category": "google"
+    },
+    {
+      "file": "com.android.vending.png",
+      "package": "com.android.vending",
+      "label": "Play Store",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.googlequicksearchbox.png",
+      "package": "com.google.android.googlequicksearchbox",
+      "label": "Google",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.keep.png",
+      "package": "com.google.android.keep",
+      "label": "Google Keep",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.apps.tachyon.png",
+      "package": "com.google.android.apps.tachyon",
+      "label": "Google Meet",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.apps.translate.png",
+      "package": "com.google.android.apps.translate",
+      "label": "Translate",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.apps.docs.editors.docs.png",
+      "package": "com.google.android.apps.docs.editors.docs",
+      "label": "Google Docs",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.apps.youtube.music.png",
+      "package": "com.google.android.apps.youtube.music",
+      "label": "YT Music",
+      "category": "google"
+    },
+    {
+      "file": "com.google.android.calendar.png",
+      "package": "com.google.android.calendar",
+      "label": "G Calendar",
+      "category": "google"
+    },
+    {
+      "file": "com.instagram.android.png",
+      "package": "com.instagram.android",
+      "label": "Instagram",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.twitter.android.png",
+      "package": "com.twitter.android",
+      "label": "X",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.zhiliaoapp.musically.png",
+      "package": "com.zhiliaoapp.musically",
+      "label": "TikTok",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.discord.png",
+      "package": "com.discord",
+      "label": "Discord",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.reddit.frontpage.png",
+      "package": "com.reddit.frontpage",
+      "label": "Reddit",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.netflix.mediaclient.png",
+      "package": "com.netflix.mediaclient",
+      "label": "Netflix",
+      "category": "thirdparty"
+    },
+    {
+      "file": "notion.id.png",
+      "package": "notion.id",
+      "label": "Notion",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.github.android.png",
+      "package": "com.github.android",
+      "label": "GitHub",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.Slack.png",
+      "package": "com.Slack",
+      "label": "Slack",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.linkedin.android.png",
+      "package": "com.linkedin.android",
+      "label": "LinkedIn",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.ubercab.png",
+      "package": "com.ubercab",
+      "label": "Uber",
+      "category": "thirdparty"
+    },
+    {
+      "file": "us.zoom.videomeetings.png",
+      "package": "us.zoom.videomeetings",
+      "label": "Zoom",
+      "category": "thirdparty"
+    },
+    {
+      "file": "org.thoughtcrime.securesms.png",
+      "package": "org.thoughtcrime.securesms",
+      "label": "Signal",
+      "category": "thirdparty"
+    },
+    {
+      "file": "org.videolan.vlc.png",
+      "package": "org.videolan.vlc",
+      "label": "VLC",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.niksoftware.snapseed.png",
+      "package": "com.niksoftware.snapseed",
+      "label": "Snapseed",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.shazam.android.png",
+      "package": "com.shazam.android",
+      "label": "Shazam",
+      "category": "thirdparty"
+    },
+    {
+      "file": "org.mozilla.firefox.png",
+      "package": "org.mozilla.firefox",
+      "label": "Firefox",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.brave.browser.png",
+      "package": "com.brave.browser",
+      "label": "Brave",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.microsoft.office.outlook.png",
+      "package": "com.microsoft.office.outlook",
+      "label": "Outlook",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.duolingo.png",
+      "package": "com.duolingo",
+      "label": "Duolingo",
+      "category": "thirdparty"
+    },
+    {
+      "file": "com.strava.png",
+      "package": "com.strava",
+      "label": "Strava",
+      "category": "thirdparty"
+    }
+  ],
+  "totalPackagedIcons": 121
+}

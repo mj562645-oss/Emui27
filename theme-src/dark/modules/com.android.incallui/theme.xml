@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.android.incallui (dark) -->
+<resources>
+    <color name="decline_normal_color">#FFFF3B45</color>
+    <color name="answer_nornal_color">#FF30CF64</color>
+    <color name="answer_normal_color">#FF30CF64</color>
+    <color name="btn_redial_color_press">#40FFFFFF</color>
+    <color name="emui_color_fg_inverse">#FFFFFFFF</color>
+    <color name="incall_button_glass_bg">#33FFFFFF</color>
+</resources>

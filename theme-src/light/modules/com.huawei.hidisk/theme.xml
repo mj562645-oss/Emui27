@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EMUI OS 27 — com.huawei.hidisk (light) -->
+<resources>
+    <color name="hidisk_bg_color">#FFF1F4F9</color>
+    <color name="hidisk_card_bg">#FFFFFFFF</color>
+    <color name="hidisk_storage_bar">#FF007AFF</color>
+    <color name="emui_accent">#FF007AFF</color>
+</resources>
